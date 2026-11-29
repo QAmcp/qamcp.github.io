@@ -5163,5 +5163,90 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.admanage/admanage-mcp": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.agenticpost/agenticpost": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.savorum/savorum": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.supposing/supposing": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.youxai/youxai": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "au.com.squadgoo/squadgoo": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "best.opendata.ai/web-intelligence": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "br.com.emmiudos/itcmd-custas": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "br.ia.politicai/vereador-2024": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ca.aportee/aportee": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ca.scanstone/scanstone": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ca.weatherradar/canada-weather": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
