@@ -5030,5 +5030,138 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.circuittwin/circuittwin": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.contextdb/memory": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.lumimusic/mcp": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.nimblebrain/careers": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.rubii/rubii-roleplay-mcp": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.supersubject/contivo-actuary": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.supersubject/contivo-oracle": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.supersubject/contivo-trader": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.supersubject/insurance-rules-kb": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.supersubject/yarrow": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.voxell/vciy": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.allagents/directory": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.cookiesforai/mcp": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.founderprism/founder-prism": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.joshlabs/tingdao": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.joshlabs/volt": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.mailtea/mailtea": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.miniaccountant/mini-accountant": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.vercel.warrant-agent-check/checks": {
+  "checked": "2026-11-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
