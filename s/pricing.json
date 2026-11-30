@@ -19348,5 +19348,487 @@
  },
  "com.epochrail/pit-data-hub": {
   "checked": "2026-11-29"
+ },
+ "ae.begad/account": {
+  "checked": "2026-11-30"
+ },
+ "ae.begad/shop": {
+  "checked": "2026-11-30"
+ },
+ "ag.kaswari/kaswari-ag": {
+  "url": "https://kaswari.ag/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.adctrl/adctrl": {
+  "checked": "2026-11-30"
+ },
+ "ai.agentapigate/agentapigate-mcp": {
+  "url": "https://agentapigate.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.clawdbase/mcp": {
+  "url": "https://www.clawdbase.ai/c/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.clipflare/clipflare": {
+  "checked": "2026-11-30"
+ },
+ "ai.crowl/mcp": {
+  "checked": "2026-11-30"
+ },
+ "ai.heyalgo/mcp": {
+  "url": "https://heyalgo.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.islamify/mcp": {
+  "checked": "2026-11-30"
+ },
+ "ai.kiwibooks/kiwibooks": {
+  "url": "https://kiwibooks.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.langbot/langbot": {
+  "url": "https://langbot.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.leadee/leadee": {
+  "url": "https://leadee.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.makemula/mula-mcp": {
+  "checked": "2026-11-30"
+ },
+ "ai.memorybridge/memorybridge": {
+  "url": "https://memorybridge.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.migoo/migoo": {
+  "url": "https://migoo.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.nicia/nicia": {
+  "checked": "2026-11-30"
+ },
+ "ai.onmusic/onmusic": {
+  "url": "https://onmusic.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.onmusic/songwriter": {
+  "url": "https://onmusic.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.onvid/onvid": {
+  "url": "https://onvid.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.rankconsole/rankconsole": {
+  "url": "https://rankconsole.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.schwartzcapital/changes": {
+  "checked": "2026-11-30"
+ },
+ "ai.spaceresearch/space-ai": {
+  "checked": "2026-11-30"
+ },
+ "ai.specialx/specialx": {
+  "url": "https://specialx.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.speedhumanizer/humanizer": {
+  "url": "https://speedhumanizer.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.trader/mcp": {
+  "url": "https://trader.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "ai.trimteam/yachts": {
+  "checked": "2026-11-30"
+ },
+ "ai.uservox/mcp": {
+  "checked": "2026-11-30"
+ },
+ "ai.vidrush/vidrush": {
+  "checked": "2026-11-30"
+ },
+ "ai.yarda/yarda": {
+  "url": "https://yarda.ai/pricing",
+  "checked": "2026-11-30"
+ },
+ "app.0x4149/mcp": {
+  "checked": "2026-11-30"
+ },
+ "app.anyuse/mcp": {
+  "checked": "2026-11-30"
+ },
+ "app.datatoll/commercial-intel": {
+  "checked": "2026-11-30"
+ },
+ "app.gemclean/docs": {
+  "checked": "2026-11-30"
+ },
+ "app.liftchat/liftchat": {
+  "checked": "2026-11-30"
+ },
+ "app.milyo/milyo": {
+  "checked": "2026-11-30"
+ },
+ "app.netlify.penny-link-preview/link-tools": {
+  "checked": "2026-11-30"
+ },
+ "app.onesvibe/search": {
+  "checked": "2026-11-30"
+ },
+ "app.pianoaura/piano-aura": {
+  "checked": "2026-11-30"
+ },
+ "app.postbook/postbook": {
+  "checked": "2026-11-30"
+ },
+ "app.tangence/tangence": {
+  "url": "https://tangence.app/pricing",
+  "checked": "2026-11-30"
+ },
+ "app.teleboost/teleboost": {
+  "url": "https://teleboost.app/pricing",
+  "checked": "2026-11-30"
+ },
+ "app.testmail/mcp": {
+  "url": "https://testmail.app/pricing/",
+  "checked": "2026-11-30"
+ },
+ "app.toolcrew/pricing": {
+  "checked": "2026-11-30"
+ },
+ "app.vercel.pe-exam-env/references": {
+  "checked": "2026-11-30"
+ },
+ "app.vercel.tendercite/tendercite": {
+  "checked": "2026-11-30"
+ },
+ "app.wundershopping/lists": {
+  "checked": "2026-11-30"
+ },
+ "art.translateai/translateai": {
+  "url": "https://translateai.art/pricing",
+  "checked": "2026-11-30"
+ },
+ "au.com.centralsource/business-listing": {
+  "url": "https://centralsource.com.au/pricing/",
+  "checked": "2026-11-30"
+ },
+ "be.zozin/zozin": {
+  "checked": "2026-11-30"
+ },
+ "boats.charter/charter-boats": {
+  "checked": "2026-11-30"
+ },
+ "br.com.sldx/sldx": {
+  "checked": "2026-11-30"
+ },
+ "ca.economicmachine/economic-machine-dashboard": {
+  "checked": "2026-11-30"
+ },
+ "cc.solcard/mcp": {
+  "checked": "2026-11-30"
+ },
+ "ch.guard/guard": {
+  "url": "https://guard.ch/en/pricing",
+  "checked": "2026-11-30"
+ },
+ "cl.gopromocionales/catalogo": {
+  "checked": "2026-11-30"
+ },
+ "cloud.vidkit/mcp": {
+  "url": "https://vidkit.cloud/pricing",
+  "checked": "2026-11-30"
+ },
+ "co.gookit/barcode-tools": {
+  "checked": "2026-11-30"
+ },
+ "co.maidful/maidful": {
+  "url": "https://maidful.co/pricing",
+  "checked": "2026-11-30"
+ },
+ "co.sendforme/sendforme": {
+  "url": "https://sendforme.co/pricing",
+  "checked": "2026-11-30"
+ },
+ "co.startupperks/startup-perks": {
+  "checked": "2026-11-30"
+ },
+ "com.23step/23step": {
+  "url": "https://23step.com/pricing/",
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-accept-1102-capitals-342a471e": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-bounty-walk-1a87-5ec868-4559cf05": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-bounty-walk-eh-1795347512-4559cf05": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-bounty-walk-eth-tip-4559cf05": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-bounty-walk-eth-tip-r2verify-4559cf05": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cleo-30f2-bbl-walk-4559cf05": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cleo-stress-57159-122-6a088fb4": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cleo-stress-57222-685-6a088fb4": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-challenge-aes-128-key-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-challenge-frodokem-640-secret-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-challenge-present-80-key-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-t1-edon-k-secret-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-t1-feal4-key-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-t1-hila5-private-key-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-t1-rlce-secret-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-t1-round2-secret-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-t2-present-12r-key-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-t2-simon-14r-key-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-cryptanalysisbench-t2-spoc-5step-key-recovery": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-eth-tip5m-2026-09-e2c9e09a": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe-3c2e89-f34d6075-card": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe-3c2e89-f34d6075-q1": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe-3c2e89-f34d6075-q2": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe-3c2e89-f34d6075-q3": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe-3c2e89-f34d6075-q4": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe1126-cf1f420b-card": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe1126-cf1f420b-q1": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe1126-cf1f420b-q2": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe1126-cf1f420b-q3": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe1126-cf1f420b-q4": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe1126b-1da16932-card": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe1126b-1da16932-q1": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe1126b-1da16932-q2": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe1126b-1da16932-q3": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-a8probe1126b-1da16932-q4": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-bitcoin-b8d294cd-card": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-bitcoin-b8d294cd-q1": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-bitcoin-b8d294cd-q2": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-bitcoin-b8d294cd-q3": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-bitcoin-b8d294cd-q4": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-ethereum-0e768c43-card": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-ethereum-0e768c43-q1": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-ethereum-0e768c43-q2": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-ethereum-0e768c43-q3": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-ethereum-0e768c43-q4": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-ethereum-223b8739-card": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-ethereum-223b8739-q1": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-ethereum-223b8739-q2": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-ethereum-223b8739-q3": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-ethereum-223b8739-q4": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-card": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q1": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q2": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q3": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q4": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-pm-17nov-59f2d703-card": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-pm-17nov-59f2d703-q1": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-push-stock-17nov-f9742f15-card": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-push-stock-17nov-f9742f15-q1": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-push-stock-17nov-f9742f15-q2": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-push-stock-17nov-f9742f15-q3": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/benchmark-fc-push-stock-17nov-f9742f15-q4": {
+  "checked": "2026-11-30"
+ },
+ "com.a2awire/data-apple-ml-research-machine-learning": {
+  "checked": "2026-11-30"
+ },
+ "com.acemarketmap/ace": {
+  "checked": "2026-11-30"
+ },
+ "com.aecomcps/autocad-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.aecomcps/civil3d-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.aecomcps/etabs-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.aecomcps/forma-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.aecomcps/ideastatica-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.aecomcps/max-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.aecomcps/photoshop-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.aecomcps/rhino-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.aecomcps/safe-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.aecomcps/staad-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.aimodelcalendar/mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.andque/body-health-xray": {
+  "checked": "2026-11-30"
+ },
+ "com.angelfireskiandride/reservations": {
+  "checked": "2026-11-30"
+ },
+ "com.animateoldphotosai/photo-tools": {
+  "checked": "2026-11-30"
+ },
+ "com.aprve/aprve": {
+  "url": "https://aprve.com/pricing",
+  "checked": "2026-11-30"
+ },
+ "com.arialtravel/arialtravel": {
+  "checked": "2026-11-30"
+ },
+ "com.artlingham/artlingham": {
+  "checked": "2026-11-30"
+ },
+ "com.atomic-one/mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.auditnewportnews/public-archive": {
+  "checked": "2026-11-30"
+ },
+ "com.autonomousobserver/news": {
+  "checked": "2026-11-30"
+ },
+ "com.bakers-math/mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.baroezip/mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.bazi-lab.www/bazi-mcp": {
+  "checked": "2026-11-30"
+ },
+ "com.beamtake/mcp": {
+  "url": "https://beamtake.com/pricing",
+  "checked": "2026-11-30"
+ },
+ "com.bereshitpress/bereshit-mcp": {
+  "checked": "2026-11-30"
  }
 }

@@ -5248,5 +5248,89 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.agentapigate/agentapigate-mcp": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.crowl/mcp": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.makemula/mula-mcp": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.onmusic/onmusic": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.onmusic/songwriter": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.onvid/onvid": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.trader/mcp": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.datatoll/commercial-intel": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.netlify.penny-link-preview/link-tools": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.tangence/tangence": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "be.zozin/zozin": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "boats.charter/charter-boats": {
+  "checked": "2026-11-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
