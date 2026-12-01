@@ -5332,5 +5332,101 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.akinly/builders": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.akinly/builders-post": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.foreverlearning/conversations": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.foreverlearning/learn": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.robosystems/roboledger": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.robosystems/sec": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.thalius/hippocampus": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.zevari/ai-sdr-kit": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.zelta/mcp": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": [
+   {
+    "id": "GHSA-rrfq-93h6-29wj",
+    "summary": "GraphQL token abilities, account takeover paths, card freeze bypass and staff-only reads (follow-up to GHSA-385w)",
+    "severity": "medium",
+    "published": "2026-11-20",
+    "url": "https://github.com/FinAegis/core-banking-prototype-laravel/security/advisories/GHSA-rrfq-93h6-29wj"
+   },
+   {
+    "id": "GHSA-385w-q6j4-5qw6",
+    "summary": "Privilege escalation, missing authorization checks and unsafe production defaults across REST, GraphQL, MCP and webhook endpoints",
+    "severity": "high",
+    "published": "2026-11-19",
+    "url": "https://github.com/FinAegis/core-banking-prototype-laravel/security/advisories/GHSA-385w-q6j4-5qw6"
+   }
+  ]
+ },
+ "br.com.december3/critic": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "br.com.sldx/sldx": {
+  "checked": "2026-12-01",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
  }
 }
