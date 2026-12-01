@@ -20108,5 +20108,311 @@
  },
  "com.a2awire/benchmark-fc-ethereum-c5c58c1f-q4": {
   "checked": "2026-12-01"
+ },
+ "ai.animatiq/mcp": {
+  "url": "https://animatiq.ai/pricing",
+  "checked": "2026-12-01"
+ },
+ "ai.bolna.mcp/server": {
+  "checked": "2026-12-01"
+ },
+ "ai.bravabase/mcp": {
+  "url": "https://bravabase.ai/pricing/",
+  "checked": "2026-12-01"
+ },
+ "ai.context-link/context-link": {
+  "checked": "2026-12-01"
+ },
+ "ai.dessn/mcp": {
+  "url": "https://www.dessn.com/pricing",
+  "checked": "2026-12-01"
+ },
+ "ai.discry/index": {
+  "checked": "2026-12-01"
+ },
+ "ai.docnexus.mcp/nexusiq": {
+  "checked": "2026-12-01"
+ },
+ "ai.fenbs/fenbs": {
+  "url": "https://fenbs.ai/pricing",
+  "checked": "2026-12-01"
+ },
+ "ai.fluidgrids/fluidgrids": {
+  "url": "https://www.fluidgrids.ai/pricing",
+  "checked": "2026-12-01"
+ },
+ "ai.hline/hline": {
+  "checked": "2026-12-01"
+ },
+ "ai.mnrv/minerva": {
+  "checked": "2026-12-01"
+ },
+ "ai.nexana/nexana": {
+  "checked": "2026-12-01"
+ },
+ "ai.onetransform/one-transform": {
+  "url": "https://onetransform.ai/pricing",
+  "checked": "2026-12-01"
+ },
+ "ai.rentest/rentest": {
+  "url": "https://rentest.ai/pricing",
+  "checked": "2026-12-01"
+ },
+ "ai.saifs/asc-842-lease-accounting": {
+  "checked": "2026-12-01"
+ },
+ "ai.saifs/credit-hold": {
+  "checked": "2026-12-01"
+ },
+ "ai.saveslot/saveslot": {
+  "checked": "2026-12-01"
+ },
+ "ai.starithm/transients": {
+  "checked": "2026-12-01"
+ },
+ "ai.taskwind/taskwind": {
+  "checked": "2026-12-01"
+ },
+ "ai.teammates/workforce": {
+  "url": "https://teammates.ai/pricing",
+  "checked": "2026-12-01"
+ },
+ "ai.tegsofttouch/touch": {
+  "checked": "2026-12-01"
+ },
+ "ai.tokenomat/account": {
+  "checked": "2026-12-01"
+ },
+ "ai.tokenomat/media": {
+  "checked": "2026-12-01"
+ },
+ "ai.tokenomat/second-opinion": {
+  "checked": "2026-12-01"
+ },
+ "ai.yaps/post-yaps": {
+  "url": "https://post.yaps.ai/pricing/",
+  "checked": "2026-12-01"
+ },
+ "app.1consent/mcp": {
+  "url": "https://1consent.app/pricing",
+  "checked": "2026-12-01"
+ },
+ "app.aifuse/second-opinion": {
+  "url": "https://aifuse.app/pricing",
+  "checked": "2026-12-01"
+ },
+ "app.botphone/bot-phone": {
+  "checked": "2026-12-01"
+ },
+ "app.clozett/clozett": {
+  "checked": "2026-12-01"
+ },
+ "app.datatoll/app-store-reviews": {
+  "checked": "2026-12-01"
+ },
+ "app.datatoll/ats-job-boards": {
+  "checked": "2026-12-01"
+ },
+ "app.datatoll/google-ads-transparency": {
+  "checked": "2026-12-01"
+ },
+ "app.datatoll/shopify-storefront": {
+  "checked": "2026-12-01"
+ },
+ "app.datatoll/youtube-transcripts": {
+  "checked": "2026-12-01"
+ },
+ "app.duckybot/ducky-stock": {
+  "checked": "2026-12-01"
+ },
+ "app.faddy/mcp": {
+  "url": "https://faddy.app/pricing/",
+  "checked": "2026-12-01"
+ },
+ "app.homelo/homelo": {
+  "checked": "2026-12-01"
+ },
+ "app.jetzo/jetzo": {
+  "checked": "2026-12-01"
+ },
+ "app.mapexporter/mapexporter": {
+  "url": "https://mapexporter.app/pricing/",
+  "checked": "2026-12-01"
+ },
+ "app.olbi/olbi": {
+  "checked": "2026-12-01"
+ },
+ "app.smally/mcp": {
+  "url": "https://smally.app/pricing",
+  "checked": "2026-12-01"
+ },
+ "app.sweetboard/sweetboard": {
+  "checked": "2026-12-01"
+ },
+ "app.tiered/salary-data": {
+  "url": "https://tiered.app/pricing",
+  "checked": "2026-12-01"
+ },
+ "app.tradelino/broker": {
+  "checked": "2026-12-01"
+ },
+ "art.atteste/connector": {
+  "checked": "2026-12-01"
+ },
+ "au.com.gpsfinance/cashflo-ai": {
+  "checked": "2026-12-01"
+ },
+ "biz.nibiashara/shelves": {
+  "checked": "2026-12-01"
+ },
+ "ca.ontariocertificationregistry/registry": {
+  "checked": "2026-12-01"
+ },
+ "cash.feel/tokenized-stocks": {
+  "url": "https://feel.cash/base/price",
+  "checked": "2026-12-01"
+ },
+ "cat.kopi/kopicat": {
+  "checked": "2026-12-01"
+ },
+ "cc.aireceptionists/ai-receptionists": {
+  "checked": "2026-12-01"
+ },
+ "cc.bestaffiliateprograms/directory": {
+  "checked": "2026-12-01"
+ },
+ "cloud.always-on/memory": {
+  "url": "https://always-on.cloud/pricing",
+  "checked": "2026-12-01"
+ },
+ "co.afterleads/afterleads": {
+  "url": "https://www.afterleads.co/pricing",
+  "checked": "2026-12-01"
+ },
+ "co.interva/interva": {
+  "url": "https://interva.co/pricing",
+  "checked": "2026-12-01"
+ },
+ "co.tryclapper/clapper": {
+  "checked": "2026-12-01"
+ },
+ "co.valiron/pass": {
+  "url": "https://www.valiron.co/pricing",
+  "checked": "2026-12-01"
+ },
+ "co.watchfaces/watchfaces": {
+  "checked": "2026-12-01"
+ },
+ "com.1000businessideas/business-ideas": {
+  "checked": "2026-12-01"
+ },
+ "com.234native/mcp": {
+  "checked": "2026-12-01"
+ },
+ "com.67aios/mycodi": {
+  "url": "https://mycodi.67aios.com/pricing",
+  "checked": "2026-12-01"
+ },
+ "com.abstractapi/mcp": {
+  "checked": "2026-12-01"
+ },
+ "com.agentceres/agentceres": {
+  "url": "https://agentceres.com/pricing",
+  "checked": "2026-12-01"
+ },
+ "com.agentcustomercare/agentcustomercare": {
+  "url": "https://agentcustomercare.com/pricing",
+  "checked": "2026-12-01"
+ },
+ "com.ahannai/hulp-op-afstand": {
+  "checked": "2026-12-01"
+ },
+ "com.ahrefsdr/mcp": {
+  "url": "https://ahrefsdr.com/pricing",
+  "checked": "2026-12-01"
+ },
+ "com.aicrewroom/crew-room": {
+  "checked": "2026-12-01"
+ },
+ "com.ainativeservicesindex/index": {
+  "checked": "2026-12-01"
+ },
+ "com.airbtics/airbtics": {
+  "checked": "2026-12-01"
+ },
+ "com.aisafetyforum/forum": {
+  "checked": "2026-12-01"
+ },
+ "com.aisourceoftruth/rooms": {
+  "url": "https://rooms.aisourceoftruth.com/pricing",
+  "checked": "2026-12-01"
+ },
+ "com.aivideowatch/pricing-mcp": {
+  "checked": "2026-12-01"
+ },
+ "com.aivocorp/assist": {
+  "checked": "2026-12-01"
+ },
+ "com.algizian/algizian": {
+  "url": "https://algizian.com/pricing",
+  "checked": "2026-12-01"
+ },
+ "com.alicebetting/alice": {
+  "checked": "2026-12-01"
+ },
+ "com.allaiforms/catalog": {
+  "checked": "2026-12-01"
+ },
+ "com.alpinkarte/gpx-maps": {
+  "checked": "2026-12-01"
+ },
+ "com.altrady/altrady": {
+  "url": "https://www.altrady.com/pricing",
+  "checked": "2026-12-01"
+ },
+ "com.ambioedge/firewall-lifecycle": {
+  "checked": "2026-12-01"
+ },
+ "com.amdital/amdital": {
+  "url": "https://www.amdital.com/pricing",
+  "checked": "2026-12-01"
+ },
+ "com.amni-scient/cad": {
+  "url": "https://amni-scient.com/amni-price",
+  "checked": "2026-12-01"
+ },
+ "com.animate4me/mcp": {
+  "url": "https://animate4me.com/pricing",
+  "checked": "2026-12-01"
+ },
+ "com.apikeg/barcode-pass": {
+  "checked": "2026-12-01"
+ },
+ "com.apikeg/calendar-ics": {
+  "checked": "2026-12-01"
+ },
+ "com.apikeg/chart-viz": {
+  "checked": "2026-12-01"
+ },
+ "com.apikeg/context-crush": {
+  "checked": "2026-12-01"
+ },
+ "com.apikeg/crm-cleanse": {
+  "checked": "2026-12-01"
+ },
+ "com.apikeg/doc-redline": {
+  "checked": "2026-12-01"
+ },
+ "com.apikeg/dom-harvest": {
+  "checked": "2026-12-01"
+ },
+ "com.apikeg/domain-deliverability": {
+  "checked": "2026-12-01"
+ },
+ "com.apikeg/hook-sink": {
+  "checked": "2026-12-01"
+ },
+ "com.apikeg/mail-preflight": {
+  "checked": "2026-12-01"
  }
 }
