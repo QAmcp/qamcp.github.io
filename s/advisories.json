@@ -5428,5 +5428,177 @@
    "OSV.dev"
   ],
   "items": []
+ },
+ "ai.adaptionlabs/adaption": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.agentapigate/crypto-prices": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.agentapigate/domain-whois": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.agentapigate/serp-api": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.alternately/alternately": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.bolna.mcp/server": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.carriersfy/carriersfy-si-factory-mcp": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.dessn/mcp": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.docnexus.mcp/nexusiq": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.hline/hline": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.nimbase/nimbase": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.saifs/asc-842-lease-accounting": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.saifs/credit-hold": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.saveslot/saveslot": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.sim/sim": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.teammates/workforce": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.tokenomat/account": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.tokenomat/media": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.tokenomat/second-opinion": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.yaps/post-yaps": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.datatoll/app-store-reviews": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.datatoll/ats-job-boards": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.datatoll/google-ads-transparency": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.datatoll/shopify-storefront": {
+  "checked": "2026-12-02",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
  }
 }
