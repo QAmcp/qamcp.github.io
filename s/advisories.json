@@ -5600,5 +5600,84 @@
    "OSV.dev"
   ],
   "items": []
+ },
+ "ai.buildonce/ai-pages": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.docnexus.mcp/docnexus": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.evonx/mcp": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.homouniversalis/mpc-multiparty-computation-quorum-secret-sharing-bgw-human-oversight-human-in-the-loop-article-14-post-quantum-pqc-dilithium-c2pa-sbom-cyclonedx-cyber-resilience-act-byzantine": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.pariter/connector": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.recordari/audeo": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.recordari/mitto": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.datatoll/youtube-transcripts": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.homelo/homelo": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.tradelino/broker": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "au.com.aipathway/connect": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
