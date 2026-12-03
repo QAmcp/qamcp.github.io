@@ -21059,5 +21059,289 @@
  "com.chiemgaufilms.agent/agent-data-api": {
   "url": "https://agent.chiemgaufilms.com/pricing",
   "checked": "2026-12-03"
+ },
+ "ai.1club/admin": {
+  "checked": "2026-12-03"
+ },
+ "ai.anyformat/anyformat": {
+  "url": "https://www.anyformat.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.autotouch/autotouch": {
+  "url": "https://www.autotouch.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.coopwork/coop": {
+  "checked": "2026-12-03"
+ },
+ "ai.darkvectorcognition/mergelock": {
+  "checked": "2026-12-03"
+ },
+ "ai.darkvectorcognition/mergelock-verifier": {
+  "checked": "2026-12-03"
+ },
+ "ai.elaichi/mcp": {
+  "url": "https://elaichi.ai/pricing/",
+  "checked": "2026-12-03"
+ },
+ "ai.fashn/fashn": {
+  "checked": "2026-12-03"
+ },
+ "ai.finboard/finboard": {
+  "url": "https://finboard.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.findmyremote/jobs": {
+  "checked": "2026-12-03"
+ },
+ "ai.findonline/site": {
+  "url": "https://findonline.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.firmable/firmable": {
+  "url": "https://developer.firmable.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.flutch/agents": {
+  "checked": "2026-12-03"
+ },
+ "ai.flutch/share": {
+  "checked": "2026-12-03"
+ },
+ "ai.founderboard/founderboard": {
+  "checked": "2026-12-03"
+ },
+ "ai.framethrower/framethrower": {
+  "url": "https://framethrower.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.gemlead/gemlead": {
+  "checked": "2026-12-03"
+ },
+ "ai.gtmworks/gtm-context": {
+  "checked": "2026-12-03"
+ },
+ "ai.gtmworks/reconnect-for-linkedin": {
+  "checked": "2026-12-03"
+ },
+ "ai.gtmworks/replies-for-reddit": {
+  "checked": "2026-12-03"
+ },
+ "ai.hillcountry/stays": {
+  "checked": "2026-12-03"
+ },
+ "ai.inite/floripa": {
+  "checked": "2026-12-03"
+ },
+ "ai.kitful/kitful": {
+  "url": "https://kitful.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.loopthink/google-ads": {
+  "url": "https://www.loopthink.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.loopthink/google-analytics": {
+  "url": "https://www.loopthink.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.loopthink/google-search-console": {
+  "url": "https://www.loopthink.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.loopthink/loopthink": {
+  "url": "https://www.loopthink.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.motionflare/motionflare": {
+  "url": "https://motionflare.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.munduro/munduro": {
+  "checked": "2026-12-03"
+ },
+ "ai.newclients/linkedin": {
+  "checked": "2026-12-03"
+ },
+ "ai.notpeople/site": {
+  "checked": "2026-12-03"
+ },
+ "ai.okaymate/okaymate": {
+  "checked": "2026-12-03"
+ },
+ "ai.operatorcommons/operator-commons": {
+  "checked": "2026-12-03"
+ },
+ "ai.scanninja/site": {
+  "checked": "2026-12-03"
+ },
+ "ai.scholarmuse/scholarmuse": {
+  "url": "https://scholarmuse.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.simplejacks/ca-software-tax": {
+  "url": "https://simplejacks.ai/pricing/",
+  "checked": "2026-12-03"
+ },
+ "ai.simplejacks/guides": {
+  "url": "https://simplejacks.ai/pricing/",
+  "checked": "2026-12-03"
+ },
+ "ai.simplejacks/guides-readonly": {
+  "url": "https://simplejacks.ai/pricing/",
+  "checked": "2026-12-03"
+ },
+ "ai.simplejacks/site-directory": {
+  "url": "https://simplejacks.ai/pricing/",
+  "checked": "2026-12-03"
+ },
+ "ai.trymontage/montage": {
+  "url": "https://trymontage.ai/pricing",
+  "checked": "2026-12-03"
+ },
+ "ai.visualmade/mcp": {
+  "checked": "2026-12-03"
+ },
+ "ai.weavist/site-check": {
+  "checked": "2026-12-03"
+ },
+ "ai.zeusi/mcp": {
+  "checked": "2026-12-03"
+ },
+ "app.adventpal/calendar": {
+  "checked": "2026-12-03"
+ },
+ "app.airsurf.agents/airsurf-post-purchase": {
+  "url": "https://airsurf.app/pricing",
+  "checked": "2026-12-03"
+ },
+ "app.apsy/apsy": {
+  "checked": "2026-12-03"
+ },
+ "app.faktio/faktio": {
+  "checked": "2026-12-03"
+ },
+ "app.gymfile/mcp": {
+  "checked": "2026-12-03"
+ },
+ "app.honestexpenses/honestexpenses": {
+  "checked": "2026-12-03"
+ },
+ "app.kaitako/kaitako": {
+  "checked": "2026-12-03"
+ },
+ "app.pumpcalc/mcp": {
+  "url": "https://pumpcalc.app/pricing/",
+  "checked": "2026-12-03"
+ },
+ "app.seocontrol/seo-control": {
+  "checked": "2026-12-03"
+ },
+ "app.spoilit/spoilit": {
+  "checked": "2026-12-03"
+ },
+ "app.thedeadliner/deadliner": {
+  "url": "https://thedeadliner.app/pricing",
+  "checked": "2026-12-03"
+ },
+ "au.com.a1corporatecars/mcp": {
+  "checked": "2026-12-03"
+ },
+ "bot.everythingbagel/eb": {
+  "checked": "2026-12-03"
+ },
+ "ca.baye/polity": {
+  "url": "https://polity.baye.ca/pricing/",
+  "checked": "2026-12-03"
+ },
+ "cloud.cineflow/cineflow": {
+  "checked": "2026-12-03"
+ },
+ "cn.pianam/engine-heart": {
+  "checked": "2026-12-03"
+ },
+ "co.mcpshelf/mcpshelf": {
+  "checked": "2026-12-03"
+ },
+ "co.ukvisasponsor/uk-visa-sponsors": {
+  "checked": "2026-12-03"
+ },
+ "coach.freddy/freddy": {
+  "url": "https://freddy.coach/pricing",
+  "checked": "2026-12-03"
+ },
+ "com.1clicksiteai/builder": {
+  "url": "https://1clicksiteai.com/pricing",
+  "checked": "2026-12-03"
+ },
+ "com.1teleport/teleport-neo": {
+  "checked": "2026-12-03"
+ },
+ "com.2aico/businesses": {
+  "checked": "2026-12-03"
+ },
+ "com.account-kit.www/mcp": {
+  "url": "https://www.account-kit.com/pricing",
+  "checked": "2026-12-03"
+ },
+ "com.afteralltaxes/paycheck": {
+  "checked": "2026-12-03"
+ },
+ "com.agtnames/agt": {
+  "checked": "2026-12-03"
+ },
+ "com.aiappmall/ai-app-mall": {
+  "url": "https://aiappmall.com/pricing",
+  "checked": "2026-12-03"
+ },
+ "com.aiotrf/band-atlas": {
+  "checked": "2026-12-03"
+ },
+ "com.anylinga/mcp": {
+  "url": "https://anylinga.com/pricing/",
+  "checked": "2026-12-03"
+ },
+ "com.arleelabs/arlee": {
+  "url": "https://arleelabs.com/pricing",
+  "checked": "2026-12-03"
+ },
+ "com.assuredbooks/assured-books": {
+  "checked": "2026-12-03"
+ },
+ "com.avazal/mcp": {
+  "checked": "2026-12-03"
+ },
+ "com.bookpal/bulk-catalog": {
+  "checked": "2026-12-03"
+ },
+ "com.buckinghamcapitalconsulting/trade-directory": {
+  "checked": "2026-12-03"
+ },
+ "com.cagenightly/cage-nightly": {
+  "checked": "2026-12-03"
+ },
+ "com.calmido/phone-number-lookup": {
+  "checked": "2026-12-03"
+ },
+ "com.chinahue/docs": {
+  "url": "https://chinahue.com/pricing",
+  "checked": "2026-12-03"
+ },
+ "com.cinegenta/studio": {
+  "url": "https://cinegenta.com/pricing",
+  "checked": "2026-12-03"
+ },
+ "com.citedevidence/citedevidence": {
+  "url": "https://citedevidence.com/pricing",
+  "checked": "2026-12-03"
+ },
+ "com.civitascommons/civitas": {
+  "checked": "2026-12-03"
+ },
+ "com.claudecolombia/comunidad-claude-colombia": {
+  "checked": "2026-12-03"
+ },
+ "com.clicassure/quotes": {
+  "checked": "2026-12-03"
  }
 }

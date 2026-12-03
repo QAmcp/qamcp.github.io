@@ -5679,5 +5679,19 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.findmyremote/jobs": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.framethrower/framethrower": {
+  "checked": "2026-12-03",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
