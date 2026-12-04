@@ -5693,5 +5693,77 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.homouniversalis/algorithmic-fairness-disparate-impact-bias-audit-nyc-local-law-144-counterfactual-recourse-iso-42001-nist-ai-rmf-california-ab-2013-sparse-merkle-revocation-ai-governance": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.homouniversalis/double-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.jaxon/dsail": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.openpaddock/mcp": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.tokenreporter/news": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.zeusi/mcp": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.miromiro/miromiro": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.smsportal/sms": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "build.hyperdrive/radar": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "cc.kreatix/kreatix": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
