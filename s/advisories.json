@@ -5765,5 +5765,78 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.adgence/adgence": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.brainlets/brainlets": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.chadix/local-seo": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.quietrobot/sandboxes": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.suprsonic/mcp": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.vlogme/vlogme": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.datatoll/google-patents": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.datatoll/telegram-public-channel": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.datatoll/uk-companies-house": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "au.com.markhe/deals": {
+  "checked": "2026-12-04",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
