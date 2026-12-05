@@ -5838,5 +5838,78 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.cartesia/mcp": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.chiroflow/clinic-growth": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.clipswarm/mcp": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.homouniversalis/academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.lanesra/mcp": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.marketsensor/research": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.nsketch/nsketch": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.semavex/vexon": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.voxell/forge": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.vercel.gouda-studios-agent-tools/gouda-studios-agent-tools": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
