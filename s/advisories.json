@@ -5911,5 +5911,54 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "app.downbad/mcp": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "cc.llcformation/us-llc-fees": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "cc.yapcam/teleprompter": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "center.operate/operate-center": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ch.antevo/guard": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ch.opencaselaw/swiss-caselaw": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ch.publy/publy": {
+  "checked": "2026-12-05",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
