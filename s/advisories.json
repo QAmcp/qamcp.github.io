@@ -5960,5 +5960,47 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.memolyn/memolyn": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.quran/mcp": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.teamdock/teamdock": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.elsinore/tiktok-shop-alerts": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.jobcontext/jobcontext": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "bot.ttrpg/grimoire": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
