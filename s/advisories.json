@@ -6002,5 +6002,62 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.mattering/hosted": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.skilltotal/skilltotal": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.snowsure/snow": {
+  "checked": "2026-12-06",
+  "sources": [
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.referradar/mcp": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.rutbot/rutbot": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.vercel.ai-badge/mcp": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.vibeproductions/vibeproductions": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "cc.firmkit/firmkit": {
+  "checked": "2026-12-06",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
