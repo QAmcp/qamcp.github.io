@@ -6220,5 +6220,166 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.chordapp/chord": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.deemerge.www/conversation-fire-detector": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.epinu/epinu": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.fontego/fontego": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.foreverlearning/memory": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.formassembly/formassembly": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.homouniversalis/golay-code-error-correction-nist-sp-800-90a-hmac-drbg-csprng-deterministic-rng-ai-governance-eu-ai-act-iso-42001-nist-ai-rmf-gb-45438-tc260-w3c-vc-rational-arithmetic-crown": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.proxiima.app/proxiima": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.surfia/surfia": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.togohq/togo": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/google-search": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/google-search-api": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/health-checkup": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/id-card-ocr": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/id-card-verify": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/id-masking": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identi-card-image1": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identi-card-image2": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identi-card1": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identi-card2": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identi-card3": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identi-card4": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identi-card5": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
