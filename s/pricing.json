@@ -23977,5 +23977,205 @@
  },
  "com.buildableapps/buildableapps": {
   "checked": "2026-12-08"
+ },
+ "ai.acepath/stem-tutor": {
+  "url": "https://acepath.ai/pricing",
+  "checked": "2026-12-08"
+ },
+ "ai.caspa/mcp": {
+  "url": "https://www.caspa.ai/pricing/",
+  "checked": "2026-12-08"
+ },
+ "ai.fifthroom/mcp": {
+  "checked": "2026-12-08"
+ },
+ "ai.hireonix/career-copilot": {
+  "url": "https://hireonix.ai/pricing",
+  "checked": "2026-12-08"
+ },
+ "ai.kolbo/kolbo": {
+  "checked": "2026-12-08"
+ },
+ "ai.pixeldojo/mcp": {
+  "url": "https://pixeldojo.ai/pricing",
+  "checked": "2026-12-08"
+ },
+ "ai.verant/verant": {
+  "url": "https://verant.ai/pricing",
+  "checked": "2026-12-08"
+ },
+ "app.alignmentchart/charts": {
+  "checked": "2026-12-08"
+ },
+ "app.bought/bought": {
+  "checked": "2026-12-08"
+ },
+ "app.cvpress/cvpress": {
+  "url": "https://cvpress.app/pricing/",
+  "checked": "2026-12-08"
+ },
+ "app.dayward/dayward": {
+  "url": "https://dayward.app/pricing",
+  "checked": "2026-12-08"
+ },
+ "app.devpack/devpack": {
+  "checked": "2026-12-08"
+ },
+ "app.floot.datenschaz-agents/agent-utility-network": {
+  "checked": "2026-12-08"
+ },
+ "app.homebears/homebears": {
+  "checked": "2026-12-08"
+ },
+ "app.hosai/hosai": {
+  "url": "https://hosai.app/pricing",
+  "checked": "2026-12-08"
+ },
+ "app.launchvideos/launch-videos": {
+  "url": "https://launchvideos.app/pricing",
+  "checked": "2026-12-08"
+ },
+ "app.mingpath/mingpath": {
+  "checked": "2026-12-08"
+ },
+ "app.musictutor/music-tutor": {
+  "checked": "2026-12-08"
+ },
+ "app.septena/tasks": {
+  "url": "https://septena.app/pricing",
+  "checked": "2026-12-08"
+ },
+ "app.seriestracker/seriestracker": {
+  "checked": "2026-12-08"
+ },
+ "app.tdrmate/tdrmate": {
+  "checked": "2026-12-08"
+ },
+ "app.ware2ware/gs1-edi-tools": {
+  "checked": "2026-12-08"
+ },
+ "app.zcashswap/crypto-swap-no-kyc-mcp": {
+  "checked": "2026-12-08"
+ },
+ "ar.argcli/domains": {
+  "checked": "2026-12-08"
+ },
+ "at.rohrer-verwaltung/angebote": {
+  "checked": "2026-12-08"
+ },
+ "au.com.crazygolfdeals/deals": {
+  "checked": "2026-12-08"
+ },
+ "au.com.foremanapp/foreman": {
+  "url": "https://www.foremanapp.com.au/pricing",
+  "checked": "2026-12-08"
+ },
+ "au.com.golfer/golf": {
+  "checked": "2026-12-08"
+ },
+ "au.com.golfmarket/gear": {
+  "checked": "2026-12-08"
+ },
+ "be.immetrics/home-checks": {
+  "checked": "2026-12-08"
+ },
+ "br.com.treinanois/tickets": {
+  "checked": "2026-12-08"
+ },
+ "by.redpet/mcp": {
+  "checked": "2026-12-08"
+ },
+ "by.redsale/mcp": {
+  "checked": "2026-12-08"
+ },
+ "ca.whichlender/lenders": {
+  "checked": "2026-12-08"
+ },
+ "co.getdemi/demi": {
+  "url": "https://getdemi.co/pricing",
+  "checked": "2026-12-08"
+ },
+ "co.gridpass/gridpass": {
+  "checked": "2026-12-08"
+ },
+ "co.shikayat/shikayat": {
+  "checked": "2026-12-08"
+ },
+ "co.socialpilot/mcp": {
+  "url": "https://www.socialpilot.co/pricing",
+  "checked": "2026-12-08"
+ },
+ "com.adminefield/adminefield": {
+  "checked": "2026-12-08"
+ },
+ "com.air3.mcp.agents/air": {
+  "url": "https://air3.com/pricing",
+  "checked": "2026-12-08"
+ },
+ "com.altpackage/packages": {
+  "checked": "2026-12-08"
+ },
+ "com.altus-works/mcp": {
+  "checked": "2026-12-08"
+ },
+ "com.askattest/mcp": {
+  "checked": "2026-12-08"
+ },
+ "com.auttickn/auttickn": {
+  "checked": "2026-12-08"
+ },
+ "com.bitcoin/explorer": {
+  "checked": "2026-12-08"
+ },
+ "com.bonadeed/domains": {
+  "checked": "2026-12-08"
+ },
+ "com.broadcastatlas/broadcast-atlas": {
+  "checked": "2026-12-08"
+ },
+ "com.bunnystudio/mcp": {
+  "checked": "2026-12-08"
+ },
+ "com.burgeonads/circuits": {
+  "checked": "2026-12-08"
+ },
+ "com.burs-ia/utils": {
+  "checked": "2026-12-08"
+ },
+ "com.buscadordevuelos/vuelos": {
+  "checked": "2026-12-08"
+ },
+ "com.buyerdd/due-diligence": {
+  "checked": "2026-12-08"
+ },
+ "com.bypupila/portfolio": {
+  "checked": "2026-12-08"
+ },
+ "com.cadenzova.decisions/decision-log": {
+  "checked": "2026-12-08"
+ },
+ "com.cadenzova.spotlight/launch-video": {
+  "url": "https://spotlight.cadenzova.com/pricing",
+  "checked": "2026-12-08"
+ },
+ "com.cadenzova.workforce/workforce": {
+  "url": "https://workforce.cadenzova.com/pricing",
+  "checked": "2026-12-08"
+ },
+ "com.caelagent/cael": {
+  "checked": "2026-12-08"
+ },
+ "com.cagatays.mailbridge/mailbridge": {
+  "checked": "2026-12-08"
+ },
+ "com.cantdetect/cantdetect": {
+  "url": "https://cantdetect.com/en/pricing",
+  "checked": "2026-12-08"
+ },
+ "com.capsena/configurator": {
+  "checked": "2026-12-08"
+ },
+ "com.cccham/reading": {
+  "checked": "2026-12-08"
  }
 }

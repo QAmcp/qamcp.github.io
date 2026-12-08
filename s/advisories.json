@@ -6381,5 +6381,167 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.fifthroom/mcp": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.kolbo/kolbo": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.pixeldojo/mcp": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.alignmentchart/charts": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identity-document-driver-license": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identity-document-id-card": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identity-document-residence-card": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/image-analysis": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/image-generation": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/income-tax-records": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/ip-history": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/korea-geo": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/korea-utilities": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/korean-forms": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/kras-report": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/kyc-verify": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/llm-text": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/location": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/market-rates": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/name-rrn-auth": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/nsfw-detection": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/ocr-api": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/ocr-identi2": {
+  "checked": "2026-12-08",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
