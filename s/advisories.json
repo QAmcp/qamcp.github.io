@@ -6711,5 +6711,167 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.getsense/sense": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.museray/mcp": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.nace/mcp": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.nuet/nuet": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.supaboard/supaboard": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/transfer-1won": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/tts-jobs": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/tts-narration": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/url-to-markdown": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/vehicle-data": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/vehicle-history": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/vehicle-model-info": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/vehicle-part": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/vehicle-parts": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/venture-biz-info": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/video-generation": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/video-tools": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/watermark": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/web-page-tools": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/whois": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/youtube-channel": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/youtube-data": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/youtube-metadata": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
