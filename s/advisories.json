@@ -6543,5 +6543,173 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.gamilab/process-scout": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.hopperlabs/guides": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.mados/mados": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.mazdek/mazdek-ai": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.owlray/owlray": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.anypush/anypush": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/parcel-tracking": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/pccc": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/pdf-convert": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/pension-records": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/property-registry": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/public-bidding": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/real-estate-price": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/real-estate-report": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/registry-corporate": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/registry-corporate-search": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/registry-realestate": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/registry-realestate-search": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/social-profiles": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/speech-to-text": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/std-price-commercial": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/stt": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/tax-certificates": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/tax-invoice-third-party-check": {
+  "checked": "2026-12-09",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
