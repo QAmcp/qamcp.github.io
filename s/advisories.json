@@ -6873,5 +6873,124 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "agency.marketinc/marcus": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.castkit/castkit": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.entityenricher/enricher": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.namova/namova": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.stav/stav": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/youtube-search": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/youtube-subtitle": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/youtube-subtitle-list": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/youtube-thumbnail": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.backmaps/backmaps-mcp": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.contendeo/contendeo": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.emberlens/emberlens": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.floot.datenschaz-agents/agent-utility-network": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.getparkflow/parkflow": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.launchvideos/launch-videos": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
