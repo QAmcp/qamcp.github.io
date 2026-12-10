@@ -6992,5 +6992,19 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.a7s/a7s": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.decimal/skill-intelligence": {
+  "checked": "2026-12-10",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
