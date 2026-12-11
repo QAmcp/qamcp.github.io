@@ -7006,5 +7006,118 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.candlefish/public": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.clearprose/clearprose": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.elegantsupport/elegantsupport": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.fireflies/fireflies": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.forminal/forminal": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.mobilenext/mcp": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.nootle/nootle": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.speko/mcp": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.spheron/mcp": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.spindown/spindown": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.stackmint/memory": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.vyg/mcp": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.zerosdr/zerosdr": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.agentban/agentban": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.agentschat/agentschat": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.lusto/app-store-screenshots": {
+  "checked": "2026-12-11",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
  }
 }
