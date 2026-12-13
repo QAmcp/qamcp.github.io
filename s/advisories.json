@@ -7119,5 +7119,811 @@
    "OSV.dev"
   ],
   "items": []
+ },
+ "ai.carsjudge/carsjudge": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.empiriolabs/mcp": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.guthlabs/public-mcp": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.hyperglove/mcp": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.imarda/imarda": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.marvenn/marvenn": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.mountainwave.meridian/meridian": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.netconverter/network-migration": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.oryh/oryh": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.papergarden/papergarden": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.syndai/syndai": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.capgo/capgo": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": [
+   {
+    "id": "GHSA-rcrw-pg2v-j9xg",
+    "summary": "Service-role metadata worker can overwrite another tenant's image object",
+    "severity": "medium",
+    "published": "2026-09-10",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-rcrw-pg2v-j9xg"
+   },
+   {
+    "id": "GHSA-8h52-44r7-w343",
+    "summary": "API-key manager can rotate an org_super_admin sibling key and recover its plaintext credential",
+    "severity": "high",
+    "published": "2026-09-10",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-8h52-44r7-w343"
+   },
+   {
+    "id": "GHSA-mqr8-g67p-jm26",
+    "summary": "Build upload proxy ignores upload expiry and lifecycle state before forwarding writes to the builder",
+    "severity": "medium",
+    "published": "2026-09-10",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-mqr8-g67p-jm26"
+   },
+   {
+    "id": "GHSA-54mj-q77q-xwx5",
+    "summary": "R - PATCH /role_bindings Missing Existing-Role Rank Check Allows org_admin to Demote org_super_admin",
+    "severity": "medium",
+    "published": "2026-09-10",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-54mj-q77q-xwx5"
+   },
+   {
+    "id": "GHSA-wf94-285x-4cgj",
+    "summary": "Android onboarding grants account-wide Play Console draft-app permission",
+    "severity": "low",
+    "published": "2026-09-09",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-wf94-285x-4cgj"
+   },
+   {
+    "id": "GHSA-5rg9-rhwj-wj76",
+    "summary": "Content-lock regression allows channel-linked r2-direct bundle versions to remain OTA-selectable and mutable",
+    "severity": "medium",
+    "published": "2026-09-09",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-5rg9-rhwj-wj76"
+   },
+   {
+    "id": "GHSA-633x-9x77-77gf",
+    "summary": "D - Channel RBAC deny overrides bypassed by bundle promotion API",
+    "severity": "high",
+    "published": "2026-09-09",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-633x-9x77-77gf"
+   },
+   {
+    "id": "GHSA-j6p6-qqcg-3fwp",
+    "summary": "R - POST /apikey app-scoped API key creation bypasses organization expiration policy",
+    "severity": "high",
+    "published": "2026-09-09",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-j6p6-qqcg-3fwp"
+   },
+   {
+    "id": "GHSA-2x4j-p4pr-fvp8",
+    "summary": "apikey_manager role can mint OTA-deploy-capable API keys it does not itself hold",
+    "severity": "medium",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-2x4j-p4pr-fvp8"
+   },
+   {
+    "id": "GHSA-jpjp-v827-j4gc",
+    "summary": "SSO provider_id is client-writable — incomplete fix in the latest migration lets an org admin hijack the org owner account",
+    "severity": "high",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-jpjp-v827-j4gc"
+   },
+   {
+    "id": "GHSA-6mj9-x3ww-rpj9",
+    "summary": "App transfer preserves stale channel permission overrides, allowing former members to control OTA release selection",
+    "severity": "medium",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-6mj9-x3ww-rpj9"
+   },
+   {
+    "id": "GHSA-qp5h-v7x3-53cq",
+    "summary": "Org admins without billing permission can mutate orgs.customer_id via direct PostgREST and break billing/plan state",
+    "severity": "high",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-qp5h-v7x3-53cq"
+   },
+   {
+    "id": "GHSA-626c-p6fq-3whq",
+    "summary": "Arbitrary channel permission overrides can grant channel permissions to non-members",
+    "severity": "medium",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-626c-p6fq-3whq"
+   },
+   {
+    "id": "GHSA-669c-gwrr-hc53",
+    "summary": "App-limited API keys can trigger service-role rewrites of out-of-scope private image objects via app icon metadata cleanup",
+    "severity": "medium",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-669c-gwrr-hc53"
+   },
+   {
+    "id": "GHSA-443r-w5p8-rhr2",
+    "summary": "Upload/write API keys can bypass manifest INSERT restrictions via app_versions.manifest and poison OTA manifest download URLs",
+    "severity": "high",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-443r-w5p8-rhr2"
+   },
+   {
+    "id": "GHSA-26x3-6mr7-989p",
+    "summary": "Deleted bundle artifacts can be served from edge cache and restored into storage",
+    "severity": "high",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-26x3-6mr7-989p"
+   },
+   {
+    "id": "GHSA-w349-9mc3-8c5x",
+    "summary": "Direct PostgREST writes to public.org_users bypass invite acceptance and add arbitrary existing users as active org admins",
+    "severity": "high",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-w349-9mc3-8c5x"
+   },
+   {
+    "id": "GHSA-r45q-x4gr-3mvv",
+    "summary": "Build upload proxy authorizes one job but forwards writes to arbitrary TUS upload resources",
+    "severity": "high",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-r45q-x4gr-3mvv"
+   },
+   {
+    "id": "GHSA-84xq-4rv7-p252",
+    "summary": "IDOR in PUT /app icon mints admin-signed URLs for arbitrary paths in the private `images` storage bucket",
+    "severity": "medium",
+    "published": "2026-09-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-84xq-4rv7-p252"
+   },
+   {
+    "id": "GHSA-qfxq-2ch8-hjg9",
+    "summary": "Deleting a user's last org role binding leaves channel permission overrides active, allowing continued OTA release selection",
+    "severity": "medium",
+    "published": "2026-08-27",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-qfxq-2ch8-hjg9"
+   },
+   {
+    "id": "GHSA-9435-5xw9-v29h",
+    "summary": "Password-only AAL1 sessions bypass enrolled MFA and can mint persistent app_admin API keys",
+    "severity": "high",
+    "published": "2026-08-27",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-9435-5xw9-v29h"
+   },
+   {
+    "id": "GHSA-5hjr-xhx8-x5j7",
+    "summary": "API key manager can impersonate a protected same-owner app-admin key via x-limited-key-id",
+    "severity": "high",
+    "published": "2026-08-27",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-5hjr-xhx8-x5j7"
+   },
+   {
+    "id": "GHSA-7g7p-fxx8-4wm8",
+    "summary": "[Security] Privilege escalation in invite_new_user_to_org: org_member can invite org_admin by bypassing rank check",
+    "severity": "high",
+    "published": "2026-08-27",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-7g7p-fxx8-4wm8"
+   },
+   {
+    "id": "GHSA-xg7v-83qv-qfff",
+    "summary": "Direct PostgREST writes to sso_providers bypass Enterprise/DNS verification and poison SSO login discovery",
+    "severity": "high",
+    "published": "2026-08-27",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-xg7v-83qv-qfff"
+   },
+   {
+    "id": "GHSA-wqc6-fhwf-qpww",
+    "summary": "User-controlled public.users.email can poison SSO account merge and attach victim SSO identity to attacker account",
+    "severity": "high",
+    "published": "2026-05-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-wqc6-fhwf-qpww"
+   },
+   {
+    "id": "GHSA-g9fc-82c2-p2r6",
+    "summary": "Exhausted or expired usage credit grants keep plugin plan_valid true, bypassing billing gates on /updates, /stats, /channel_self, and attachments",
+    "severity": "high",
+    "published": "2026-05-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-g9fc-82c2-p2r6"
+   },
+   {
+    "id": "GHSA-8p6w-x7jg-v4xq",
+    "summary": "Broken cursor pagination in /private/devices on the Cloudflare/workerd path causes duplicate-page loops and inaccessible later rows",
+    "severity": "medium",
+    "published": "2026-05-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-8p6w-x7jg-v4xq"
+   },
+   {
+    "id": "GHSA-hqq2-87cp-j83x",
+    "summary": "Deleted bundles remain selectable by /updates because channel version joins do not exclude app_versions.deleted=true",
+    "severity": "medium",
+    "published": "2026-05-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-hqq2-87cp-j83x"
+   },
+   {
+    "id": "GHSA-pw8p-5jg6-cxj3",
+    "summary": "Upload-scoped API key can retarget app_versions.r2_path and trigger deletion of another R2 bundle object",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-pw8p-5jg6-cxj3"
+   },
+   {
+    "id": "GHSA-q52j-ggvx-cr4v",
+    "summary": "Plan-blocked apps can still create publicly readable orphaned R2 attachments that survive app deletion",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-q52j-ggvx-cr4v"
+   },
+   {
+    "id": "GHSA-vmgg-crr8-887p",
+    "summary": "Read-only org member can insert public.manifest rows and poison /updates manifest download URLs",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-vmgg-crr8-887p"
+   },
+   {
+    "id": "GHSA-5r52-m8r9-7f8x",
+    "summary": "Cross-org app takeover in /private/role_bindings via mismatched org_id and app_id authorization",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-5r52-m8r9-7f8x"
+   },
+   {
+    "id": "GHSA-ccm4-hf72-p28m",
+    "summary": "Scoped API key can perform cross-org destructive actions by inheriting owner-user permissions",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-ccm4-hf72-p28m"
+   },
+   {
+    "id": "GHSA-95g7-xwwx-j737",
+    "summary": "Read-only API key cancels running native builds via SSE disconnect privilege inversion in /build/logs/:jobId",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-95g7-xwwx-j737"
+   },
+   {
+    "id": "GHSA-x3vq-34gg-cwq7",
+    "summary": "SSO Prelink Cross-Org Account Disruption - Enterprise Admin Can Delete Password Identity of Users in Foreign Orgs",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-x3vq-34gg-cwq7"
+   },
+   {
+    "id": "GHSA-rvvc-rvxv-qcrh",
+    "summary": "RBAC demotion does not clear org_users.user_right - demoted super_admin retains access to delete_non_compliant_bundles and count_non_compliant_bundles",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-rvvc-rvxv-qcrh"
+   },
+   {
+    "id": "GHSA-2h89-vcvx-5pvh",
+    "summary": "MiddlewareKey x-limited-key-id subkey scope bypass: limited_to_orgs and limited_to_apps constraints are completely ignored (+ missing validateSubkeyUser cross-tenant check)",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-2h89-vcvx-5pvh"
+   },
+   {
+    "id": "GHSA-6g74-8cpq-g2c8",
+    "summary": "Enforce_hashed_api_keys can be bypassed on the PostgREST/RLS plane via plaintext capgkey authentication",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-6g74-8cpq-g2c8"
+   },
+   {
+    "id": "GHSA-854w-xj7g-prv3",
+    "summary": "transfer_app() leaves deploy_history.owner_org on the source org, causing stale cross-org deployment-history authorization after app transfer",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-854w-xj7g-prv3"
+   },
+   {
+    "id": "GHSA-55q2-p3m2-x66x",
+    "summary": "Org admins can assign org-level RBAC roles at app scope, including to pending invitees, leading to end-to-end privilege escalation after invite acceptance",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-55q2-p3m2-x66x"
+   },
+   {
+    "id": "GHSA-v9jp-r5wh-qqcp",
+    "summary": "Direct PostgREST update of public.apps.owner_org bypasses transfer_app() and leaves app_versions.owner_org with the previous organization",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-v9jp-r5wh-qqcp"
+   },
+   {
+    "id": "GHSA-pgmr-gw53-7f77",
+    "summary": "Unauthenticated /updates defaultChannel resolves private channels and leaks channel-specific version/config state",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-pgmr-gw53-7f77"
+   },
+   {
+    "id": "GHSA-76qq-gg2p-pwwj",
+    "summary": "Cross-tenant preview namespace collision via non-bijective __ → . decoding causes preview misrouting / denial of preview",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-76qq-gg2p-pwwj"
+   },
+   {
+    "id": "GHSA-vwpp-cqv5-cmfm",
+    "summary": "Non-expiring API keys bypass require_apikey_expiration for webhook management endpoints",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-vwpp-cqv5-cmfm"
+   },
+   {
+    "id": "GHSA-964v-j58v-2q3h",
+    "summary": "Authenticated org admin can bypass /organization security-setting validation via direct browser-side public.orgs updates",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-964v-j58v-2q3h"
+   },
+   {
+    "id": "GHSA-ph9c-vwjq-pqhj",
+    "summary": "Write-scoped API keys can bypass channels immutability and directly mutate protected channel configuration via PostgREST",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-ph9c-vwjq-pqhj"
+   },
+   {
+    "id": "GHSA-3cmp-pm5x-8464",
+    "summary": "Multiple same-platform public channels can coexist, while unnamed /updates selects a single implicit winner",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-3cmp-pm5x-8464"
+   },
+   {
+    "id": "GHSA-hwc7-j2p6-43xp",
+    "summary": "App-limited all API keys can update and delete sibling account API keys outside their app scope",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-hwc7-j2p6-43xp"
+   },
+   {
+    "id": "GHSA-mhrc-qhq8-872f",
+    "summary": "Authenticated org/app scope mismatch in /private/create_device allows device creation for an app using a foreign org_id",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-mhrc-qhq8-872f"
+   },
+   {
+    "id": "GHSA-73p9-mprg-7r75",
+    "summary": "App-limited API keys can distinguish existing sibling app IDs via GET /statistics/app/:app_id (401 for fake apps vs 500/PGRST116 for real inaccessible apps)",
+    "severity": "low",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-73p9-mprg-7r75"
+   },
+   {
+    "id": "GHSA-q7xv-p34q-v365",
+    "summary": "Org-limited API keys can bypass limited_to_orgs and read other organizations’ member data via GET /organization/members",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-q7xv-p34q-v365"
+   },
+   {
+    "id": "GHSA-jhjh-vp9p-54fg",
+    "summary": "Cross-Domain SSO Email Assertion Allows Account Takeover via Identity Merge in provision-user",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-jhjh-vp9p-54fg"
+   },
+   {
+    "id": "GHSA-6ffx-8hjj-jhhf",
+    "summary": "SQL Injection via Unvalidated `limit` Parameter in Admin Stats Endpoint (Cloudflare Analytics Engine)",
+    "severity": "low",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-6ffx-8hjj-jhhf"
+   },
+   {
+    "id": "GHSA-c5jf-5wxg-mgrq",
+    "summary": "Unauthenticated SSO check-domain Endpoint Exposes Internal org_id and provider_id",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-c5jf-5wxg-mgrq"
+   },
+   {
+    "id": "GHSA-fch8-pp28-mw2x",
+    "summary": "Regression: private get_orgs_v7(userid) RPC remains anonymously invokable and leaks foreign users’ organization membership, roles, billing metadata, and management email",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-fch8-pp28-mw2x"
+   },
+   {
+    "id": "GHSA-4qwf-mrgx-mvfx",
+    "summary": "App-scoped all API key can bypass org encrypted-bundle enforcement by downgrading app_versions.session_key via direct PostgREST update",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-4qwf-mrgx-mvfx"
+   },
+   {
+    "id": "GHSA-qvr7-f6j6-64wp",
+    "summary": "App-scoped API keys can invoke org-scoped webhook test deliveries outside their app scope",
+    "severity": "high",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-qvr7-f6j6-64wp"
+   },
+   {
+    "id": "GHSA-42vv-8j94-24wj",
+    "summary": "middlewareKey: x-limited-key-id weak parsing allows silent bypass/disable of subkey enforcement (NaN/0/duplicate header ambiguity)",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-42vv-8j94-24wj"
+   },
+   {
+    "id": "GHSA-7r6g-whg3-5mm4",
+    "summary": "Unauthenticated Supabase RPCs expose API key validity + user/org permission oracles (get_user_id, get_org_perm_for_apikey)",
+    "severity": "medium",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-7r6g-whg3-5mm4"
+   },
+   {
+    "id": "GHSA-3wfv-m8fq-7r5g",
+    "summary": "Bussiness Level DOS -> Account Pre-Registration and Deletion Leads to Permanent User Lockout ",
+    "severity": "critical",
+    "published": "2026-05-07",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-3wfv-m8fq-7r5g"
+   },
+   {
+    "id": "GHSA-f83x-p28r-pf74",
+    "summary": "SQL Injection in Cloudflare Analytics Engine Queries (cloudflare.ts)",
+    "severity": "high",
+    "published": "2026-04-24",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-f83x-p28r-pf74"
+   },
+   {
+    "id": "GHSA-vhjp-62qf-33mx",
+    "summary": "🛡️ Bug Report: Improper Input Validation in Password Policy Allows Extremely Large Password Length Leading to Organization-wide Account Lockout (Application-Level DoS)",
+    "severity": "high",
+    "published": "2026-03-19",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-vhjp-62qf-33mx"
+   },
+   {
+    "id": "GHSA-qprp-873h-mx6f",
+    "summary": "SSRF and Privilege Escalation in Builder Upload Proxy via Path Traversal",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-qprp-873h-mx6f"
+   },
+   {
+    "id": "GHSA-8mpm-q7mh-8fvh",
+    "summary": "Capgo CLI: symlink-following local secret writes enable arbitrary file overwrite + world-readable credentials (0600 missing)",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-8mpm-q7mh-8fvh"
+   },
+   {
+    "id": "GHSA-mh5p-rrhp-442q",
+    "summary": "Unauthenticated org existence + billing status disclosure via Supabase RPC is_trial_org / is_paying_org (public sb_publishable key)",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-mh5p-rrhp-442q"
+   },
+   {
+    "id": "GHSA-v3jp-r95g-x4mm",
+    "summary": "Unauthenticated cross-tenant disclosure of org plan limits via Supabase RPC public.get_current_plan_max_org(uuid) (GRANT to anon)",
+    "severity": "medium",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-v3jp-r95g-x4mm"
+   },
+   {
+    "id": "GHSA-vvm7-xhcj-m94h",
+    "summary": "Unauthenticated RBAC bindings + member email disclosure via get_org_user_access_rbac NULL-auth bypass",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-vvm7-xhcj-m94h"
+   },
+   {
+    "id": "GHSA-42xj-3h9w-26h5",
+    "summary": "Unauthenticated Supabase RPC public.record_build_time allows cross-tenant creation and tampering of billing build logs (integrity + billing abuse)",
+    "severity": "critical",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-42xj-3h9w-26h5"
+   },
+   {
+    "id": "GHSA-42f8-v563-5763",
+    "summary": "Unauthenticated SECURITY DEFINER RPC record_build_time allows cross-tenant build-time accounting poisoning (billing/quota impact)",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-42f8-v563-5763"
+   },
+   {
+    "id": "GHSA-g4hx-x8gc-x6rw",
+    "summary": "Unauthenticated SECURITY DEFINER RPC public.upsert_version_meta allows cross-tenant writes to version_meta (persistent storage metrics poisoning)",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-g4hx-x8gc-x6rw"
+   },
+   {
+    "id": "GHSA-35q8-ghfg-vp6m",
+    "summary": "Unauthenticated org existence oracle via public Supabase RPC public.invite_user_to_org(email, org_id, invite_type) (SECURITY DEFINER)",
+    "severity": "medium",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-35q8-ghfg-vp6m"
+   },
+   {
+    "id": "GHSA-8432-3cgm-vw5j",
+    "summary": "Unauthenticated org existence oracle via public Supabase RPC public.rescind_invitation(email, org_id) (SECURITY DEFINER)",
+    "severity": "low",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-8432-3cgm-vw5j"
+   },
+   {
+    "id": "GHSA-gfpq-vphf-6gcm",
+    "summary": "Unauthenticated cross-tenant org/app usage metrics disclosure via Supabase RPCs (get_app_metrics, get_global_metrics, get_total_metrics) (org existence oracle)",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-gfpq-vphf-6gcm"
+   },
+   {
+    "id": "GHSA-73rv-fpp7-r3r4",
+    "summary": "Unauthenticated Supabase PostgREST exposes global_stats (MRR/total_revenue + plan mix + usage telemetry)",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-73rv-fpp7-r3r4"
+   },
+   {
+    "id": "GHSA-hj3h-v877-g5rx",
+    "summary": "Org-scoped read API key can read other tenants’ webhook secrets and delivery logs via Supabase PostgREST (cross-tenant RLS/scoping bypass)",
+    "severity": "critical",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-hj3h-v877-g5rx"
+   },
+   {
+    "id": "GHSA-qrrx-x3qf-x87v",
+    "summary": "Non-admin API keys can read webhook signing secrets (webhooks.secret) via Supabase REST, enabling forged Capgo webhooks",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-qrrx-x3qf-x87v"
+   },
+   {
+    "id": "GHSA-fhgj-7376-qxwx",
+    "summary": "Unauthenticated SECURITY DEFINER RPC get_identity_apikey_only leaks API key owner user_id and provides key-validity oracle (chains to org + management_email via get_orgs_v6)",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-fhgj-7376-qxwx"
+   },
+   {
+    "id": "GHSA-f6v3-xv4g-79h5",
+    "summary": "Public-key accessible credential-check endpoint enables password spraying (CORS *, no rate limiting) via /functions/v1/private/validate_password_compliance",
+    "severity": "high",
+    "published": "2026-03-17",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-f6v3-xv4g-79h5"
+   },
+   {
+    "id": "GHSA-8p92-wcp2-c9j4",
+    "summary": "Orphaned File Retention and Continued Access",
+    "severity": "medium",
+    "published": "2026-03-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-8p92-wcp2-c9j4"
+   },
+   {
+    "id": "GHSA-qmrm-qgwr-55jf",
+    "summary": "Account Deletion Causes Device-Level Access Restriction",
+    "severity": "medium",
+    "published": "2026-03-08",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-qmrm-qgwr-55jf"
+   },
+   {
+    "id": "GHSA-wjqr-gmx8-jj56",
+    "summary": "Unauthenticated Supabase RPC exist_app_v2(appid) (SECURITY DEFINER) bypasses RLS and reveals whether an app_id exists",
+    "severity": "low",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-wjqr-gmx8-jj56"
+   },
+   {
+    "id": "GHSA-h5jf-xgvh-hgjw",
+    "summary": "Unauthenticated get_total_metrics(org_id) RPC leaks organization usage metrics and enables org existence oracle",
+    "severity": "medium",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-h5jf-xgvh-hgjw"
+   },
+   {
+    "id": "GHSA-m7mm-35v3-82f4",
+    "summary": "Unauthenticated get_orgs_v6(userid) RPC leaks organization membership, roles, billing/trial metadata, and management email (PII)",
+    "severity": "high",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-m7mm-35v3-82f4"
+   },
+   {
+    "id": "GHSA-72j4-9qp5-hfrg",
+    "summary": "Cross-tenant build job control (cancel/start) via jobId parameter enables build sabotage (BOLA)",
+    "severity": "high",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-72j4-9qp5-hfrg"
+   },
+   {
+    "id": "GHSA-2xjq-h43m-592f",
+    "summary": "Unauthenticated SECURITY DEFINER RPC find_apikey_by_value Exposes API Key Metadata to anon",
+    "severity": "medium",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-2xjq-h43m-592f"
+   },
+   {
+    "id": "GHSA-x34h-gc65-f6g4",
+    "summary": "Unauthenticated org member email disclosure via Supabase RPC get_org_members callable with public sb_publishable_* key",
+    "severity": "high",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-x34h-gc65-f6g4"
+   },
+   {
+    "id": "GHSA-2ff8-7h96-hwfp",
+    "summary": "App-limited API keys can mint unrestricted API keys via /functions/v1/apikey (scope escalation to org-wide access)",
+    "severity": "high",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-2ff8-7h96-hwfp"
+   },
+   {
+    "id": "GHSA-cw88-ch2j-8vqj",
+    "summary": "Preview subdomain app lookup uses ILIKE with user-controlled appId; _ wildcard collisions break preview (app_not_found) and can cause app-id confusion",
+    "severity": "medium",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-cw88-ch2j-8vqj"
+   },
+   {
+    "id": "GHSA-q6gm-xfwr-44f5",
+    "summary": "Unauthenticated /replication endpoint leaks internal PostgreSQL replication telemetry (slot names + WAL LSNs)",
+    "severity": "low",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-q6gm-xfwr-44f5"
+   },
+   {
+    "id": "GHSA-grc7-98pf-h8hq",
+    "summary": "Unvalidated redirect URLs in Stripe billing flows (open redirect via callbackUrl / successUrl / cancelUrl)",
+    "severity": "medium",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-grc7-98pf-h8hq"
+   },
+   {
+    "id": "GHSA-83f5-439g-pwmj",
+    "summary": "Login CSRF / Session Fixation: console.capgo.app/login accepts access_token + refresh_token in URL query and auto-authenticates",
+    "severity": "high",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-83f5-439g-pwmj"
+   },
+   {
+    "id": "GHSA-fmm3-3qcg-85j6",
+    "summary": "Unauthenticated app existence oracle via public.transfer_app RPC (distinct errors for existing vs non-existing app_id)",
+    "severity": "medium",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-fmm3-3qcg-85j6"
+   },
+   {
+    "id": "GHSA-q2xx-6h9x-43fw",
+    "summary": "Authenticated Resource Exhaustion (DoS) via Unlimited Demo App Creation (POST /app/demo)",
+    "severity": "high",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-q2xx-6h9x-43fw"
+   },
+   {
+    "id": "GHSA-vj24-j594-3wv3",
+    "summary": "Unauthorized channel overwrite and ownership takeover via POST /channel name collision",
+    "severity": "high",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-vj24-j594-3wv3"
+   },
+   {
+    "id": "GHSA-c5q7-7fwr-hx6v",
+    "summary": "Organization members API fails when image_url is NULL due to strict Zod validation",
+    "severity": "low",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-c5q7-7fwr-hx6v"
+   },
+   {
+    "id": "GHSA-34p8-fh3m-376x",
+    "summary": "500 Internal Server Error on /private/accept_invitation when magic_invite_string is invalid (tmp_users “single JSON object” coercion)",
+    "severity": "medium",
+    "published": "2026-03-03",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-34p8-fh3m-376x"
+   },
+   {
+    "id": "GHSA-62jm-xp28-x4xw",
+    "summary": "EXIF METADATA IN App informations Image Upload ",
+    "severity": "medium",
+    "published": "2026-02-26",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-62jm-xp28-x4xw"
+   },
+   {
+    "id": "GHSA-qq85-vjrq-m75g",
+    "summary": "Potential Privilege Escalation via SECURITY DEFINER function apply_usage_overage allowing unauthorized billing manipulation",
+    "severity": "high",
+    "published": "2026-02-26",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-qq85-vjrq-m75g"
+   },
+   {
+    "id": "GHSA-w2cr-vcwj-69x2",
+    "summary": "🛡️ Bug Report: Improper 2FA Implementation — User Can Enforce Team 2FA Without Enabling Own 2FA",
+    "severity": "high",
+    "published": "2026-02-25",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-w2cr-vcwj-69x2"
+   },
+   {
+    "id": "GHSA-w56g-jv78-hf79",
+    "summary": "Account Takeover via Insecure Email Change Mechanism",
+    "severity": "high",
+    "published": "2026-02-10",
+    "url": "https://github.com/Cap-go/capgo.app/security/advisories/GHSA-w56g-jv78-hf79"
+   }
+  ]
+ },
+ "app.mettr/mettr": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.minicle/minicle": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.posthero/posthero": {
+  "checked": "2026-12-13",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
