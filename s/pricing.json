@@ -26510,5 +26510,287 @@
  },
  "owner/mcp.lead-scorer.com/mcp": {
   "checked": "2026-12-14"
+ },
+ "ai.bolta/bolta": {
+  "url": "https://bolta.ai/pricing",
+  "checked": "2026-12-14"
+ },
+ "ai.borealhost/mcp": {
+  "checked": "2026-12-14"
+ },
+ "ai.bvlabs.eodata/fair-eo": {
+  "checked": "2026-12-14"
+ },
+ "ai.camly/camly": {
+  "checked": "2026-12-14"
+ },
+ "ai.chinamarketing/intelligence": {
+  "url": "https://www.chinamarketing.ai/pricing",
+  "checked": "2026-12-14"
+ },
+ "ai.depix/plugin": {
+  "checked": "2026-12-14"
+ },
+ "ai.enyal/enyal": {
+  "checked": "2026-12-14"
+ },
+ "ai.fatemaster/fatemaster": {
+  "checked": "2026-12-14"
+ },
+ "ai.forgecinema/forge": {
+  "checked": "2026-12-14"
+ },
+ "ai.getperspective/mcp": {
+  "url": "https://getperspective.ai/pricing",
+  "checked": "2026-12-14"
+ },
+ "ai.harnyx/research": {
+  "url": "https://harnyx.ai/pricing",
+  "checked": "2026-12-14"
+ },
+ "ai.hermitsh/mese": {
+  "checked": "2026-12-14"
+ },
+ "ai.hermitsh/quest": {
+  "checked": "2026-12-14"
+ },
+ "ai.hermitsh/shrimp": {
+  "checked": "2026-12-14"
+ },
+ "ai.impulselabs/impulse": {
+  "checked": "2026-12-14"
+ },
+ "ai.jawz/jawz": {
+  "checked": "2026-12-14"
+ },
+ "ai.merchloom/merchloom": {
+  "url": "https://merchloom.ai/pricing",
+  "checked": "2026-12-14"
+ },
+ "ai.pipelyt/pipelyt": {
+  "checked": "2026-12-14"
+ },
+ "ai.polywire/mcp": {
+  "checked": "2026-12-14"
+ },
+ "ai.primetra/primetra": {
+  "url": "https://primetra.ai/pricing",
+  "checked": "2026-12-14"
+ },
+ "ai.scoutfly/scoutfly": {
+  "url": "https://scoutfly.ai/pricing",
+  "checked": "2026-12-14"
+ },
+ "ai.seltz/seltz-ai-seltz-mcp": {
+  "url": "https://seltz.ai/pricing",
+  "checked": "2026-12-14"
+ },
+ "ai.sinogate/mcp": {
+  "checked": "2026-12-14"
+ },
+ "ai.smartico/smartico": {
+  "checked": "2026-12-14"
+ },
+ "ai.trybounty/agent": {
+  "checked": "2026-12-14"
+ },
+ "ai.trybounty/buyer": {
+  "checked": "2026-12-14"
+ },
+ "ai.velvt/velvt": {
+  "checked": "2026-12-14"
+ },
+ "ai.whichagent/registry": {
+  "url": "https://whichagent.ai/pricing",
+  "checked": "2026-12-14"
+ },
+ "ai.wixma/product-photos": {
+  "checked": "2026-12-14"
+ },
+ "ai.wizardwatcher/account": {
+  "checked": "2026-12-14"
+ },
+ "ai.zapcap/zapcap": {
+  "url": "https://zapcap.ai/pricing/",
+  "checked": "2026-12-14"
+ },
+ "app.aiscope/free-models": {
+  "checked": "2026-12-14"
+ },
+ "app.aiuniverse/catalog": {
+  "checked": "2026-12-14"
+ },
+ "app.apick/ai": {
+  "checked": "2026-12-14"
+ },
+ "app.apick/business-search": {
+  "checked": "2026-12-14"
+ },
+ "app.approvepost/approvepost": {
+  "url": "https://approvepost.app/pricing",
+  "checked": "2026-12-14"
+ },
+ "app.authfix/email-auth-check": {
+  "url": "https://authfix.app/pricing",
+  "checked": "2026-12-14"
+ },
+ "app.bithut/bithut": {
+  "url": "https://bithut.app/pricing",
+  "checked": "2026-12-14"
+ },
+ "app.carsua/carsua": {
+  "checked": "2026-12-14"
+ },
+ "app.ffly/ffly": {
+  "checked": "2026-12-14"
+ },
+ "app.georuler/georuler": {
+  "checked": "2026-12-14"
+ },
+ "app.greenscreenmemes.api/green-screen-memes": {
+  "checked": "2026-12-14"
+ },
+ "app.my-ex/myex-platform": {
+  "checked": "2026-12-14"
+ },
+ "app.perunit/compute": {
+  "checked": "2026-12-14"
+ },
+ "app.railway.up.agent-cutout-production/agent-cutout": {
+  "checked": "2026-12-14"
+ },
+ "app.railway.up.agent-ears-production/agent-ears": {
+  "checked": "2026-12-14"
+ },
+ "app.railway.up.agent-ladder-production/agent-ladder": {
+  "checked": "2026-12-14"
+ },
+ "app.railway.up.agent-lite-llm-production/agent-lite-llm": {
+  "checked": "2026-12-14"
+ },
+ "app.railway.up.agent-translate-production/agent-translate": {
+  "checked": "2026-12-14"
+ },
+ "app.railway.up.agent-watch-production/agent-watch": {
+  "checked": "2026-12-14"
+ },
+ "app.railway.up.cognitive-commons-production/cognitive-commons": {
+  "checked": "2026-12-14"
+ },
+ "app.railway.up.killflag-production/killflag": {
+  "checked": "2026-12-14"
+ },
+ "app.railway.up.pir-inquiry-production/pir-inquiry-desk": {
+  "checked": "2026-12-14"
+ },
+ "app.rendrr/nextcall": {
+  "checked": "2026-12-14"
+ },
+ "app.revpin/revpin": {
+  "checked": "2026-12-14"
+ },
+ "app.screenkits/screenkits": {
+  "url": "https://screenkits.app/pricing/",
+  "checked": "2026-12-14"
+ },
+ "app.signwire/signwire": {
+  "url": "https://signwire.app/pricing",
+  "checked": "2026-12-14"
+ },
+ "app.stardays/star-days": {
+  "checked": "2026-12-14"
+ },
+ "app.stencilpro/stencilpro": {
+  "url": "https://stencilpro.app/pricing",
+  "checked": "2026-12-14"
+ },
+ "app.superdirector/superdirector": {
+  "url": "https://superdirector.app/pricing",
+  "checked": "2026-12-14"
+ },
+ "app.tomli/tomli": {
+  "checked": "2026-12-14"
+ },
+ "app.trenmo/trenmo": {
+  "url": "https://trenmo.app/pricing",
+  "checked": "2026-12-14"
+ },
+ "app.vercel.worldweatherlive/worldweatherlive": {
+  "checked": "2026-12-14"
+ },
+ "app.vercel.yangdon-os/yangnam-donkatsu": {
+  "checked": "2026-12-14"
+ },
+ "app.vimap/vimap": {
+  "checked": "2026-12-14"
+ },
+ "app.zortix/mcp": {
+  "checked": "2026-12-14"
+ },
+ "au.com.peptidoo/peptidoo": {
+  "checked": "2026-12-14"
+ },
+ "bot.dxb/dubai-venues": {
+  "checked": "2026-12-14"
+ },
+ "br.com.caraivaexclusiva/booking": {
+  "checked": "2026-12-14"
+ },
+ "br.com.centralwine/loja": {
+  "checked": "2026-12-14"
+ },
+ "br.com.nota4you/nota4you": {
+  "checked": "2026-12-14"
+ },
+ "br.com.redsterna/agent-ready": {
+  "checked": "2026-12-14"
+ },
+ "build.hyperdrive/lightspeak": {
+  "url": "https://lightspeak.dev/pricing",
+  "checked": "2026-12-14"
+ },
+ "business.i4u/mcp": {
+  "checked": "2026-12-14"
+ },
+ "ca.truenorthapi/truenorth": {
+  "url": "https://truenorthapi.ca/pricing",
+  "checked": "2026-12-14"
+ },
+ "ca.webcad.app/webcad": {
+  "checked": "2026-12-14"
+ },
+ "click.kash/kash-catalog": {
+  "checked": "2026-12-14"
+ },
+ "cloud.omkar/omkar-cloud": {
+  "checked": "2026-12-14"
+ },
+ "club.botbop/botbop": {
+  "checked": "2026-12-14"
+ },
+ "club.thedinnertable/dinners": {
+  "checked": "2026-12-14"
+ },
+ "co.adbanana/adbanana": {
+  "url": "https://adbanana.co/pricing",
+  "checked": "2026-12-14"
+ },
+ "co.budgetfitter/mcp": {
+  "checked": "2026-12-14"
+ },
+ "co.hellobot/mcp": {
+  "checked": "2026-12-14"
+ },
+ "co.keysearch/keysearch": {
+  "checked": "2026-12-14"
+ },
+ "co.loomark/mcp": {
+  "checked": "2026-12-14"
+ },
+ "co.shoulu/shoulu": {
+  "checked": "2026-12-14"
+ },
+ "com.51toko/collaboration-network": {
+  "checked": "2026-12-14"
  }
 }

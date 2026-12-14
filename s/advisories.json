@@ -7997,5 +7997,98 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.borealhost/mcp": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.fatemaster/fatemaster": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.getperspective/mcp": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.scoutfly/scoutfly": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.sinogate/mcp": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.wizardwatcher/account": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/ai": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/business-search": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.georuler/georuler": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.greenscreenmemes.api/green-screen-memes": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.tracklo/tracklo": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.tripmemo/photo-books": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.universalmcp/abbyy": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
