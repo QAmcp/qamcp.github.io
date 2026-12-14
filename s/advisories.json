@@ -7925,5 +7925,77 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.agentpublish/agentpublish": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.kugu/kugu": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.notis/mcp": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.rielx/rielx": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.tryklint/klint": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.septena/tasks": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.sevenwaves/seven-waves": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.thepushback/pushback": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.tingdong/mcp": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.tokentide/mcp": {
+  "checked": "2026-12-14",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
