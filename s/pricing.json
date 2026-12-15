@@ -26998,5 +26998,481 @@
  "com.burs-ia/mcp": {
   "url": "https://burs-ia.com/pricing",
   "checked": "2026-12-15"
+ },
+ "ai.14all/14all": {
+  "checked": "2026-12-15"
+ },
+ "ai.1alexander/watchfire": {
+  "checked": "2026-12-15"
+ },
+ "ai.alison/alison-mcp": {
+  "url": "https://alison.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.brainorb/brainorb": {
+  "url": "https://brainorb.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.buivo/buivo": {
+  "url": "https://buivo.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.capitalatlas/capital-atlas": {
+  "url": "https://capitalatlas.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.ctrlreality/truth-index": {
+  "url": "https://ctrlreality.ai/plans",
+  "checked": "2026-12-15"
+ },
+ "ai.cutplan/cutplan": {
+  "url": "https://cutplan.ai/en/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.drastro/astrology-calc": {
+  "checked": "2026-12-15"
+ },
+ "ai.fetch42/instagram-creators": {
+  "checked": "2026-12-15"
+ },
+ "ai.hanria/agent-mandate-check": {
+  "checked": "2026-12-15"
+ },
+ "ai.hiringnow/mcp": {
+  "url": "https://hiringnow.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.inboxtoapps/mail": {
+  "checked": "2026-12-15"
+ },
+ "ai.increation/increation": {
+  "url": "https://www.increation.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.instantly/mcp": {
+  "checked": "2026-12-15"
+ },
+ "ai.intangible/mcp": {
+  "url": "https://www.intangible.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.introlink/introlink": {
+  "url": "https://introlink.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.ivev/ivev-mcp-server": {
+  "checked": "2026-12-15"
+ },
+ "ai.kinsy/mcp-server": {
+  "url": "https://kinsy.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.luger/luger": {
+  "url": "https://luger.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.mapre/mapre": {
+  "url": "https://mapre.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.marklens/records": {
+  "url": "https://marklens.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.nostradeamus/connector": {
+  "checked": "2026-12-15"
+ },
+ "ai.nuvalab/nuva-video": {
+  "url": "https://platform.nuvalab.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.plusvibe/plusvibe": {
+  "url": "https://plusvibe.ai/plans",
+  "checked": "2026-12-15"
+ },
+ "ai.quickads/quickads": {
+  "url": "https://www.quickads.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.quickads/quickads-discover": {
+  "url": "https://www.quickads.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.runlab/calculators": {
+  "checked": "2026-12-15"
+ },
+ "ai.scholargateway/wiley-scholar-gateway": {
+  "checked": "2026-12-15"
+ },
+ "ai.selba/selba": {
+  "url": "https://selba.ai/en/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.superbay/superbay": {
+  "checked": "2026-12-15"
+ },
+ "ai.tellmewine/wine-shop": {
+  "checked": "2026-12-15"
+ },
+ "ai.tokino/visibility": {
+  "checked": "2026-12-15"
+ },
+ "ai.tunee/tunee": {
+  "url": "https://www.tunee.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.uniplug/uniplug": {
+  "checked": "2026-12-15"
+ },
+ "ai.upcut/upcut": {
+  "url": "https://upcut.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.usecanvas/ai-canvas": {
+  "url": "https://usecanvas.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.userose/rose": {
+  "url": "https://userose.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.userose/website-agent": {
+  "url": "https://userose.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.vantastic/script-format": {
+  "checked": "2026-12-15"
+ },
+ "ai.viroo/viroo": {
+  "url": "https://viroo.ai/en/pricing",
+  "checked": "2026-12-15"
+ },
+ "ai.wingflow/wingflow": {
+  "url": "https://wingflow.ai/pricing",
+  "checked": "2026-12-15"
+ },
+ "app.ai-atlas/ai-atlas": {
+  "checked": "2026-12-15"
+ },
+ "app.ai-twin/ai-twin": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/amazon-product": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/app-reviews": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/apt-school": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/auction-insight": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/bank-code": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/base64-to-image": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/bid-award": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/bid-notice": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-package-company": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-package-lead": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-package-region": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-academy": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-beauty": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-cafe": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-closed": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-construction": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-email": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-factory": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-finance": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-food": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-fresh": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-it": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-marketing": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-medical": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-mobile": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-nearby": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-pro": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-procurement": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-realty": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-region": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-scale": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-seller": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-stats": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/biz-search-venture": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/bldrgst": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/building-use-check": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/business-doc-ocr": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/car-market-trend": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/check-email-valid": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/civil-documents": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/commercial-zone": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/company-news": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/corp-finance": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/counterparty-compliance-report": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/coupang-product": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-ai": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-batch": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-bid-calc": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-brief": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-changes": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-compare": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-docs": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-docs-status": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-investment": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-jobs-status": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-market-report": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-photos": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/court-auction-recommend": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/crawl-youtube": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/crypto-market": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/dart-company": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/dart-disclosure": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/dart-financials": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/debarred-check": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/debarred-company": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-ai-write": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-assist": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-attachment-add": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-attachment-list": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-attachment-remove": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-create": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-delete": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-download": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-download-bundle": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-download-pdf": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-finalize": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-get": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-list": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-quota": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-quote": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-review": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-template": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-templates": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-update": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-verify": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-workflow-answer": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-workflow-apply": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-workflow-cancel": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-workflow-get": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-workflow-quote": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/document-workflow-start": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/docx-to-pdf": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/draw-watermark-image": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/draw-watermark-pdf": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/ecommerce-registration": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/email-risk-batch": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/etax-invoice": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/exchange-rate": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/extract-video-thumbnail": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/face-blur": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/face-detection": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/face-similarity": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/family-certificates": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/form-ai-fill": {
+  "checked": "2026-12-15"
+ },
+ "app.apick/form-bundle": {
+  "checked": "2026-12-15"
  }
 }

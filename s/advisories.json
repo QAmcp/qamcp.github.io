@@ -8090,5 +8090,161 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.1alexander/watchfire": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.breakpass/whatsapp-sms-call-alerts": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.buivo/buivo": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.cvil/deepchart": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.file2markdown/file2markdown": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.foreverlearning/safety": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.gptease/gptease": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.kinsy/mcp-server": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.mapre/mapre": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.marklens/records": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.metag/metag": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.nuvalab/nuva-video": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.picsha/picsha": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.propilot/propilot": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.saifs/customer-lifetime-value": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.saifs/revenue-allocation": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.superbay/superbay": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.taskaid/taskaid": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.viroo/viroo": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.ai-atlas/ai-atlas": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/amazon-product": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/app-reviews": {
+  "checked": "2026-12-15",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
