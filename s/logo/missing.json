@@ -2211,5 +2211,9 @@
  "ai.viroo/viroo": "2026-12-15",
  "app.ai-twin/ai-twin": "2026-12-15",
  "ai.defiagent/mcp": "2026-12-16",
- "ai.notegateway/notegateway": "2026-12-16"
+ "ai.notegateway/notegateway": "2026-12-16",
+ "ai.likelink/radar": "2026-12-16",
+ "ai.quantilus/quantilus": "2026-12-16",
+ "ai.tapely/transcribe": "2026-12-16",
+ "ai.vsnews/vsnews": "2026-12-16"
 }

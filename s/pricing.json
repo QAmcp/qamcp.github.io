@@ -27930,5 +27930,142 @@
  },
  "app.apick/get-tax-clearance-cert": {
   "checked": "2026-12-16"
+ },
+ "ai.adplay/maker": {
+  "url": "https://adplay.ai/pricing/",
+  "checked": "2026-12-16"
+ },
+ "ai.adplay/research": {
+  "url": "https://adplay.ai/pricing/",
+  "checked": "2026-12-16"
+ },
+ "ai.agami/public-data": {
+  "checked": "2026-12-16"
+ },
+ "ai.chatimg/image-generator": {
+  "url": "https://chatimg.ai/pricing",
+  "checked": "2026-12-16"
+ },
+ "ai.gugudata/gugudata-ai": {
+  "checked": "2026-12-16"
+ },
+ "ai.heatshot/mcp": {
+  "checked": "2026-12-16"
+ },
+ "ai.kaizen-labs/kaizen-labs": {
+  "checked": "2026-12-16"
+ },
+ "ai.likelink/radar": {
+  "checked": "2026-12-16"
+ },
+ "ai.openscraper/google-maps": {
+  "url": "https://openscraper.ai/api-pricing",
+  "checked": "2026-12-16"
+ },
+ "ai.quantilus/quantilus": {
+  "url": "https://quantilus.ai/pricing",
+  "checked": "2026-12-16"
+ },
+ "ai.tapely/transcribe": {
+  "url": "https://tapely.ai/en/pricing",
+  "checked": "2026-12-16"
+ },
+ "ai.thunders/thunders": {
+  "url": "https://www.thunders.ai/pricing",
+  "checked": "2026-12-16"
+ },
+ "ai.vsnews/vsnews": {
+  "checked": "2026-12-16"
+ },
+ "ai.zenvara/server": {
+  "url": "https://zenvara.ai/pricing",
+  "checked": "2026-12-16"
+ },
+ "am.armdex/armdex": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-tax-payment-history": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-tax-return-history": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-tax-return-pdf": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-tech-cert-verify": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-vat-tax-base-cert": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-vehicle-history": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-vehicle-owner-verify": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-vehicle-register-doc": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-wage-income-statement": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-watermark": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/get-withholding-submit-history": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/google-maps-search": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/google-news-search": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/google-rank-check": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/google-shopping-search": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/hide-rrn": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/hipass-unpaid": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/hiring-signal": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/holiday-info": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/housing-finance": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/html-to-pdf": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/identi-card-image3": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/identi-card-image4": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/identi-card-image5": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/identity-document-passport": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/image-batch-create": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/image-batch-result": {
+  "checked": "2026-12-16"
+ },
+ "app.apick/image-batch-status": {
+  "checked": "2026-12-16"
  }
 }
