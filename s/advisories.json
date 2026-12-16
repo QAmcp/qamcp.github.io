@@ -8554,5 +8554,160 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.etincel/etincel-nonfiction": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.rootscan/site-check": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.uspipeline/construction-intelligence": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/commercial-zone": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/company-news": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/corp-finance": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/counterparty-compliance-report": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/coupang-product": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-ai": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-batch": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-bid-calc": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-brief": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-changes": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-compare": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-docs": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-docs-status": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-investment": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-jobs-status": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-market-report": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-photos": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/court-auction-recommend": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/crawl-youtube": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
