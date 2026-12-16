@@ -8246,5 +8246,159 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.taskmatch/human-tasks": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/apt-school": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/auction-insight": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/bank-code": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/base64-to-image": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/bid-award": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/bid-notice": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-package-company": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-package-lead": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-package-region": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-academy": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-beauty": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-cafe": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-closed": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-construction": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-email": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-factory": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-finance": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-food": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-fresh": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/biz-search-it": {
+  "checked": "2026-12-16",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
