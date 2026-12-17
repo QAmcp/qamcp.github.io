@@ -8863,5 +8863,159 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "app.agentkube/mcp": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-quote": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-review": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-template": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-templates": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-update": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-verify": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-workflow-answer": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-workflow-apply": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-workflow-cancel": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-workflow-get": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-workflow-quote": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-workflow-start": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/docx-to-pdf": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/draw-watermark-image": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/draw-watermark-pdf": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/ecommerce-registration": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/email-risk-batch": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/etax-invoice": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/exchange-rate": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/extract-video-thumbnail": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/face-blur": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }

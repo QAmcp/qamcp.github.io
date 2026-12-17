@@ -28797,5 +28797,138 @@
  },
  "com.caelaralabs/open-edge-network": {
   "checked": "2026-12-17"
+ },
+ "ai.crowdsolve/crowdsolve": {
+  "checked": "2026-12-17"
+ },
+ "ai.dadaland/dadaland": {
+  "checked": "2026-12-17"
+ },
+ "ai.deskdrop/deskdrop": {
+  "url": "https://deskdrop.ai/pricing",
+  "checked": "2026-12-17"
+ },
+ "ai.kunads/kunads": {
+  "checked": "2026-12-17"
+ },
+ "ai.pixal3d/pixal3d-mcp": {
+  "checked": "2026-12-17"
+ },
+ "ai.superglue/dynamics-365-business-central": {
+  "url": "https://superglue.ai/pricing/",
+  "checked": "2026-12-17"
+ },
+ "ai.superglue/dynamics-365-sales": {
+  "url": "https://superglue.ai/pricing/",
+  "checked": "2026-12-17"
+ },
+ "ai.superglue/sap": {
+  "url": "https://superglue.ai/pricing/",
+  "checked": "2026-12-17"
+ },
+ "ai.usertold/usertold-mcp": {
+  "url": "https://usertold.ai/pricing",
+  "checked": "2026-12-17"
+ },
+ "ai.village/village": {
+  "checked": "2026-12-17"
+ },
+ "ai.yacti/notes": {
+  "checked": "2026-12-17"
+ },
+ "al.shtepiza/shtepiza": {
+  "checked": "2026-12-17"
+ },
+ "app.agentkube/mcp": {
+  "checked": "2026-12-17"
+ },
+ "app.alphajourney/journal": {
+  "url": "https://alphajourney.app/pricing",
+  "checked": "2026-12-17"
+ },
+ "app.areaform/areaform": {
+  "url": "https://areaform.app/pricing/",
+  "checked": "2026-12-17"
+ },
+ "app.dontes/dontes": {
+  "checked": "2026-12-17"
+ },
+ "app.earthandhound/earth-and-hound": {
+  "checked": "2026-12-17"
+ },
+ "app.flaim/mcp": {
+  "checked": "2026-12-17"
+ },
+ "app.flowral.mcp/planner": {
+  "url": "https://flowral.app/pricing",
+  "checked": "2026-12-17"
+ },
+ "app.fourzerotwo/pagehistory": {
+  "checked": "2026-12-17"
+ },
+ "app.heyrank/heyrank": {
+  "url": "https://www.heyrank.app/pricing",
+  "checked": "2026-12-17"
+ },
+ "app.looqate/looqate": {
+  "checked": "2026-12-17"
+ },
+ "app.mathboard/mathboard": {
+  "checked": "2026-12-17"
+ },
+ "app.nasesvatba/wedding": {
+  "checked": "2026-12-17"
+ },
+ "app.netlify.momochecks/batch-check": {
+  "checked": "2026-12-17"
+ },
+ "app.praticos/os": {
+  "checked": "2026-12-17"
+ },
+ "app.quorely/quorely": {
+  "checked": "2026-12-17"
+ },
+ "app.recodeals/price-oracle": {
+  "checked": "2026-12-17"
+ },
+ "app.shimon/shimon": {
+  "checked": "2026-12-17"
+ },
+ "app.slideshift.www/slideshift": {
+  "checked": "2026-12-17"
+ },
+ "app.taborganizer/docs": {
+  "checked": "2026-12-17"
+ },
+ "app.uselagom/lagom": {
+  "checked": "2026-12-17"
+ },
+ "biz.sierrabooks/sierrabooks": {
+  "checked": "2026-12-17"
+ },
+ "br.srv.seguroviagem/seguro-viagem": {
+  "checked": "2026-12-17"
+ },
+ "ch.servicekuhn/jobs": {
+  "checked": "2026-12-17"
+ },
+ "club.glosa/glosa": {
+  "checked": "2026-12-17"
+ },
+ "co.sponsorjobs/jobs": {
+  "checked": "2026-12-17"
+ },
+ "co.workatlas/mcp": {
+  "checked": "2026-12-17"
+ },
+ "com.402panel/mcp": {
+  "checked": "2026-12-17"
+ },
+ "com.abackaudio/aback-audio": {
+  "checked": "2026-12-17"
+ },
+ "com.adacehire/hire": {
+  "url": "https://adacehire.com/pricing/",
+  "checked": "2026-12-17"
  }
 }
