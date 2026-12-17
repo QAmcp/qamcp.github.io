@@ -8709,5 +8709,159 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.polarrank/mcp": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.ultranaut/ultranaut": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/crypto-market": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/dart-company": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/dart-disclosure": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/dart-financials": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/debarred-check": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/debarred-company": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-ai-write": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-assist": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-attachment-add": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-attachment-list": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-attachment-remove": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-create": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-delete": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-download": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-download-bundle": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-download-pdf": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-finalize": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-get": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-list": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/document-quota": {
+  "checked": "2026-12-17",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
