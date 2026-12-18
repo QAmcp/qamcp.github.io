@@ -9017,5 +9017,159 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.browse/browse-ai": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.dubbly/dubbly": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.ganju/ganju": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.housespec/housespec": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.openmeetings/hosted": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/face-detection": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/face-similarity": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/family-certificates": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/form-ai-fill": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/form-bundle": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/form-document": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/form-fields": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/form-list": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/form-preview": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/gemini-jobs-create": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/gemini-jobs-status": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-address-autocomplete": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-address-cleanup": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-address-quality": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-address-search": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-admin-code": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-batch-geocode": {
+  "checked": "2026-12-18",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
