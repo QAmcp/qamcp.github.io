@@ -29612,5 +29612,161 @@
  },
  "com.ausbab-secops/secops": {
   "checked": "2026-12-19"
+ },
+ "ac.colleague/meeting-polls": {
+  "checked": "2026-12-19"
+ },
+ "aero.vibe/vibe-talk": {
+  "checked": "2026-12-19"
+ },
+ "ai.customergpt/customergpt": {
+  "url": "https://customergpt.ai/pricing",
+  "checked": "2026-12-19"
+ },
+ "ai.gradually.mcp/benchmarks": {
+  "checked": "2026-12-19"
+ },
+ "ai.gsignals/gsignals": {
+  "url": "https://gsignals.ai/pricing",
+  "checked": "2026-12-19"
+ },
+ "ai.henhao/mcp": {
+  "checked": "2026-12-19"
+ },
+ "ai.kivohub/whatsapp": {
+  "checked": "2026-12-19"
+ },
+ "ai.liquidagent.api/liquid-agent": {
+  "checked": "2026-12-19"
+ },
+ "ai.nodox/sandbox": {
+  "checked": "2026-12-19"
+ },
+ "ai.predictiontool/predictiontool": {
+  "checked": "2026-12-19"
+ },
+ "ai.synthers/synthers": {
+  "checked": "2026-12-19"
+ },
+ "ai.syro/syro-mcp-server": {
+  "url": "https://syro.ai/pricing",
+  "checked": "2026-12-19"
+ },
+ "ai.traxer/powersports-public-mcp": {
+  "url": "https://www.traxer.ai/pricing",
+  "checked": "2026-12-19"
+ },
+ "ai.veida/veida-mcp": {
+  "url": "https://veida.ai/pricing",
+  "checked": "2026-12-19"
+ },
+ "ai.voxt/voxt": {
+  "checked": "2026-12-19"
+ },
+ "app.ballball/padel": {
+  "checked": "2026-12-19"
+ },
+ "app.buildagora/buildagora": {
+  "checked": "2026-12-19"
+ },
+ "app.carcheck/mcp": {
+  "url": "https://carcheck.app/pricing",
+  "checked": "2026-12-19"
+ },
+ "app.commandcore/commandcore": {
+  "checked": "2026-12-19"
+ },
+ "app.devta/devta-app": {
+  "checked": "2026-12-19"
+ },
+ "app.employeestore/employee-store": {
+  "checked": "2026-12-19"
+ },
+ "app.historical/catalog": {
+  "checked": "2026-12-19"
+ },
+ "app.incorpus/incorpus": {
+  "checked": "2026-12-19"
+ },
+ "app.lovable.agent-evidence-oracle/agent-evidence-oracle": {
+  "url": "https://agent-evidence-oracle.lovable.app/pricing",
+  "checked": "2026-12-19"
+ },
+ "app.manio/manio": {
+  "checked": "2026-12-19"
+ },
+ "app.musku/musku": {
+  "checked": "2026-12-19"
+ },
+ "app.railway.up.agent-utilities-production/agentpass-korea-changecheck-renderpass": {
+  "checked": "2026-12-19"
+ },
+ "app.railway.up.tunedial-production/tunedial": {
+  "checked": "2026-12-19"
+ },
+ "app.spek/chatgpt": {
+  "url": "https://spek.app/pricing",
+  "checked": "2026-12-19"
+ },
+ "app.spek/mcp": {
+  "url": "https://spek.app/pricing",
+  "checked": "2026-12-19"
+ },
+ "app.staqk/staqk": {
+  "checked": "2026-12-19"
+ },
+ "app.swipeui/mcp": {
+  "url": "https://swipeui.app/pricing",
+  "checked": "2026-12-19"
+ },
+ "app.tilaa/business": {
+  "checked": "2026-12-19"
+ },
+ "app.web.myorbis/orbis-delhi": {
+  "checked": "2026-12-19"
+ },
+ "au.com.propradar/propradar": {
+  "url": "https://propradar.com.au/pricing",
+  "checked": "2026-12-19"
+ },
+ "ca.spascanada/spas": {
+  "checked": "2026-12-19"
+ },
+ "cards.postbox/postbox-cards": {
+  "checked": "2026-12-19"
+ },
+ "ch.agentlaun/growth": {
+  "url": "https://www.agentlaun.ch/pricing/",
+  "checked": "2026-12-19"
+ },
+ "cn.bln/docs": {
+  "checked": "2026-12-19"
+ },
+ "co.aicheck/ai-check": {
+  "url": "https://aicheck.co/pricing",
+  "checked": "2026-12-19"
+ },
+ "co.bingofy.www/music-bingo": {
+  "url": "https://www.bingofy.co/pricing",
+  "checked": "2026-12-19"
+ },
+ "co.geohorizons/wemo-web": {
+  "checked": "2026-12-19"
+ },
+ "coach.fishing/fishing-learning": {
+  "checked": "2026-12-19"
+ },
+ "coach.seto/seto-coach": {
+  "url": "https://seto.coach/pricing/",
+  "checked": "2026-12-19"
+ },
+ "com.90squares/mcp": {
+  "checked": "2026-12-19"
+ },
+ "com.a1brick/docs": {
+  "checked": "2026-12-19"
+ },
+ "com.a1brick/mcp": {
+  "checked": "2026-12-19"
  }
 }

@@ -9255,5 +9255,160 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.customergpt/customergpt": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.kivohub/whatsapp": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.liquidagent.api/liquid-agent": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.syro/syro-mcp-server": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.traxer/powersports-public-mcp": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.veida/veida-mcp": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-compare-address": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-district-boundary": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-geojson-analyze": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-measure": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-neighborhood": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-place-search": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-reverse": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-site-score": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geo-standardize": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/geocode": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-accident-free-7y": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-biz-purchase-total": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-building-register": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-building-register-cho": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-business-cert-bundle": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-business-purchase": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
