@@ -9171,5 +9171,89 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.graphon/graphon": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.harmony/harmony": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.homouniversalis/sovereign-commerce-x402-mpp-escrow-pacioli-agentic-payments-kya-mandate-usdc-stripe-tempo": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.homouniversalis/x402-mpp-escrow-kya-sovereign-commerce": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.leonai/leonai": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.manycast/manycast": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.mapmyapp/control-plane": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.opencloud/opencloud": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.paralens/paralens": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.screenfire/screenfire": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.sunra/sunra": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.traxy/traxy": {
+  "checked": "2026-12-19",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
