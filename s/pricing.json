@@ -30128,5 +30128,132 @@
  "co.warpcloud/warpcloud": {
   "url": "https://warpcloud.co/pricing",
   "checked": "2026-12-20"
+ },
+ "ai.allgas/mcp": {
+  "url": "https://www.allgas.ai/pricing",
+  "checked": "2026-12-20"
+ },
+ "ai.dablock/visibility-index": {
+  "checked": "2026-12-20"
+ },
+ "ai.dabyte/visibility-index": {
+  "checked": "2026-12-20"
+ },
+ "ai.dashpad/dashpad": {
+  "url": "https://dashpad.ai/pricing",
+  "checked": "2026-12-20"
+ },
+ "ai.fugentic/fugentic": {
+  "checked": "2026-12-20"
+ },
+ "ai.jacqui/jacqui": {
+  "checked": "2026-12-20"
+ },
+ "ai.jointlens/jointlens": {
+  "checked": "2026-12-20"
+ },
+ "ai.macronomix/macronomix": {
+  "checked": "2026-12-20"
+ },
+ "ai.oversia/ai-act-check": {
+  "checked": "2026-12-20"
+ },
+ "ai.oversia/oversia": {
+  "checked": "2026-12-20"
+ },
+ "ai.sessiontwin/sessiontwin": {
+  "checked": "2026-12-20"
+ },
+ "ai.spaise/job-finder": {
+  "checked": "2026-12-20"
+ },
+ "ai.wular/auth": {
+  "url": "https://auth.wular.ai/pricing",
+  "checked": "2026-12-20"
+ },
+ "ai.ypai.learn/courses": {
+  "checked": "2026-12-20"
+ },
+ "app.adgent/adgent": {
+  "checked": "2026-12-20"
+ },
+ "app.backify/mcp": {
+  "checked": "2026-12-20"
+ },
+ "app.btccyclecompass/compass": {
+  "checked": "2026-12-20"
+ },
+ "app.cliprise/cliprise": {
+  "url": "https://www.cliprise.app/pricing",
+  "checked": "2026-12-20"
+ },
+ "app.cloudish.sable-kite-check/base-feed-check": {
+  "checked": "2026-12-20"
+ },
+ "app.dockhaus/dockhaus": {
+  "checked": "2026-12-20"
+ },
+ "app.horcrux/mcp": {
+  "url": "https://horcrux.app/pricing",
+  "checked": "2026-12-20"
+ },
+ "app.imagelayer/imagelayer": {
+  "checked": "2026-12-20"
+ },
+ "app.makeitmindful/make-it-mindful": {
+  "url": "https://makeitmindful.app/pricing",
+  "checked": "2026-12-20"
+ },
+ "app.netlify.x402hub-402/x402hub": {
+  "checked": "2026-12-20"
+ },
+ "app.postard/mcp": {
+  "url": "https://postard.app/pricing",
+  "checked": "2026-12-20"
+ },
+ "app.print/printapp": {
+  "url": "https://print.app/pricing",
+  "checked": "2026-12-20"
+ },
+ "app.schedulix/schedulix-mcp": {
+  "url": "https://www.schedulix.app/pricing",
+  "checked": "2026-12-20"
+ },
+ "app.seoaeogeo/seo-aeo-geo": {
+  "url": "https://seoaeogeo.app/pricing",
+  "checked": "2026-12-20"
+ },
+ "app.sitehound/sitehound": {
+  "checked": "2026-12-20"
+ },
+ "app.thebinding/the-binding": {
+  "checked": "2026-12-20"
+ },
+ "ar.cubrite/cubrite": {
+  "checked": "2026-12-20"
+ },
+ "bg.elixea/mcp": {
+  "checked": "2026-12-20"
+ },
+ "bid.dauthau/dauthau": {
+  "checked": "2026-12-20"
+ },
+ "biz.consigliere/honest-polygon-x402": {
+  "checked": "2026-12-20"
+ },
+ "br.com.trilhahub/financial": {
+  "checked": "2026-12-20"
+ },
+ "br.ia.nexocfo.ferramentas/calculadoras": {
+  "checked": "2026-12-20"
+ },
+ "capital.sophon/sophon-capital": {
+  "checked": "2026-12-20"
+ },
+ "cc.kitaby/quran": {
+  "checked": "2026-12-20"
+ },
+ "cloud.doner/flowers": {
+  "checked": "2026-12-20"
  }
 }

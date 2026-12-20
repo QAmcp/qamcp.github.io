@@ -9564,5 +9564,152 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.allgas/mcp": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.dablock/visibility-index": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.dabyte/visibility-index": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-etax-purchase-summary": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-etax-sales-list": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-etax-sales-summary": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-etax-stats": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-etax-status": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-fact-cert": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-adoption": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-adoption-detail": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-basic": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-basic-detail": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-bundle": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-family": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-family-detail": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-full-adoption": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-full-adoption-detail": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-marriage": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-family-cert-marriage-detail": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-financial-statement-cert": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
