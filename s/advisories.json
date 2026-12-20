@@ -9410,5 +9410,159 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.post0/post0": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-business-registration-cert": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-business-sales": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-car-flooding": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-car-scrap": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-cash-receipt-amend": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-cash-receipt-cancel": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-cash-receipt-deduction": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-cash-receipt-issue": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-cash-receipt-list": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-closure-cert": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-confirm-verify": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-consumer-usage-total": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-driver-career-cert": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-driving-license": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-employment": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-employment-insurance-burden": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-etax-amend": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-etax-client-list": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-etax-issue": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-etax-item-list": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-etax-purchase-list": {
+  "checked": "2026-12-20",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
