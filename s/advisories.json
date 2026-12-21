@@ -9711,5 +9711,152 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.cpabrain/cpa-brain": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-franchise-sales-total": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-gov-bundle": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-gwangju-water-bill": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-health-bundle": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-health-checkup": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-health-payment-certificate": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-health-premium-status": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-housing-bundle": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-housing-loan-stage": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-housing-pension-balance": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-housing-refund-balance": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-immigration-fact-cert": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-income-amount-cert": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-income-bundle": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-income-by-payer": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-income-cert-bundle": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-income-data-check": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-land-register": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-bundle": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-accident-confirm": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
