@@ -9858,5 +9858,152 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.brila/website-for-business": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.homesage/mcp": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.tryelip/hiring": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.tryelip/jobs": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.agentlife.income/agent-passive-income": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-bundle": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-fine-paid": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-fine-unpaid": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-international-license": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-license-incapacity": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-license-info": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-license-suspension": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-muin-list": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-penalty-paid": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-penalty-points": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-penalty-unpaid": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-license-fine-violation-check": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-local-tax-clearance-cert": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-local-tax-payment": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-military-service-cert": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-mortgage-application": {
+  "checked": "2026-12-21",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
