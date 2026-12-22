@@ -30793,5 +30793,226 @@
  },
  "co.byondr/qr-code-generator": {
   "checked": "2026-12-22"
+ },
+ "ai.belege/mcp": {
+  "checked": "2026-12-22"
+ },
+ "ai.focusfish/focusfish": {
+  "checked": "2026-12-22"
+ },
+ "ai.hermitsh/answers-are-in": {
+  "checked": "2026-12-22"
+ },
+ "ai.hermitsh/bridge": {
+  "checked": "2026-12-22"
+ },
+ "ai.kawaru/mcp": {
+  "checked": "2026-12-22"
+ },
+ "ai.leakyfunnel.mcp/leakyfunnel": {
+  "checked": "2026-12-22"
+ },
+ "ai.marqio/trademark-search": {
+  "checked": "2026-12-22"
+ },
+ "ai.mooninc.stayledger/rental-rules": {
+  "url": "https://stayledger.mooninc.ai/pricing",
+  "checked": "2026-12-22"
+ },
+ "ai.motyv/motyv": {
+  "checked": "2026-12-22"
+ },
+ "ai.sellerguy/store": {
+  "checked": "2026-12-22"
+ },
+ "ai.simpleworx/simpleworx": {
+  "checked": "2026-12-22"
+ },
+ "ai.talktogina/gina": {
+  "checked": "2026-12-22"
+ },
+ "ai.taoip/tao-ip": {
+  "url": "https://taoip.ai/pricing",
+  "checked": "2026-12-22"
+ },
+ "ai.voxell/cve-kev-openvex-trivy-vulnerability-sbom": {
+  "url": "https://vciy.com/pricing",
+  "checked": "2026-12-22"
+ },
+ "ai.wolven/candidates": {
+  "checked": "2026-12-22"
+ },
+ "ai.wolven/employers": {
+  "checked": "2026-12-22"
+ },
+ "ai.yolodex/yolodex": {
+  "checked": "2026-12-22"
+ },
+ "ai.zeroexternal/zeroexternal": {
+  "checked": "2026-12-22"
+ },
+ "am.myip/myip": {
+  "checked": "2026-12-22"
+ },
+ "app.botbound/botbound": {
+  "url": "https://botbound.app/pricing",
+  "checked": "2026-12-22"
+ },
+ "app.citeshot/mcp": {
+  "checked": "2026-12-22"
+ },
+ "app.facilehaccp/facilehaccp": {
+  "checked": "2026-12-22"
+ },
+ "app.fourtothefloor/mcp": {
+  "checked": "2026-12-22"
+ },
+ "app.grid-hub/gridhub": {
+  "url": "https://grid-hub.app/pricing",
+  "checked": "2026-12-22"
+ },
+ "app.htmlive/htmlive": {
+  "checked": "2026-12-22"
+ },
+ "app.knoqra/knoqra": {
+  "url": "https://knoqra.app/pricing/",
+  "checked": "2026-12-22"
+ },
+ "app.lumonora/mcp": {
+  "url": "https://lumonora.app/pricing",
+  "checked": "2026-12-22"
+ },
+ "app.megapotato/ai-image-upscaler": {
+  "url": "https://megapotato.app/pricing",
+  "checked": "2026-12-22"
+ },
+ "app.portfolio-lens/portfolio-lens": {
+  "checked": "2026-12-22"
+ },
+ "app.repasario/repasario": {
+  "url": "https://repasario.app/plans",
+  "checked": "2026-12-22"
+ },
+ "app.replish/replish": {
+  "url": "https://replish.app/pricing",
+  "checked": "2026-12-22"
+ },
+ "app.shortmaker/shortmaker": {
+  "url": "https://shortmaker.app/pricing",
+  "checked": "2026-12-22"
+ },
+ "app.socialbirds/mcp": {
+  "checked": "2026-12-22"
+ },
+ "app.theartlookout/open-calls": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/15five-engage": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/adtraction": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/airtable": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/akeneo": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/appian-platform": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/asana": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/balsamiq": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/bluecherry-erp": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/brightedge": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/canvas-lms": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/dialpad": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/discourse": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/dropbox": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/duo-iam": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/excalidraw": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/frame-io": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/gohighlevel": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/google-sheets": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/hashicorp-terraform-cloud-and-enterprise": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/hotjar": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/huntress-managed-itdr": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/jira": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/maino": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/manychat": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/monday-com": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/nomio": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/opsgenie": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/outbrain": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/papercut": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/plainid-platform": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/rightworks-connect-iq": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/skool": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/slb-a-global-technology-company": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/teamleader": {
+  "checked": "2026-12-22"
+ },
+ "app.universalmcp/third-bridge": {
+  "checked": "2026-12-22"
+ },
+ "app.userb/crash-lab": {
+  "checked": "2026-12-22"
  }
 }

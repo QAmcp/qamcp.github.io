@@ -10152,5 +10152,152 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.voxell/cve-kev-openvex-trivy-vulnerability-sbom": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-pension-credit-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-personal-income": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-pkg-business-closure-check": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-pkg-business-loan-check": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-pkg-career-verification": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-pkg-driver-hiring-check": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-pkg-personal-rehabilitation-check": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-pkg-rental-eligibility-check": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-pkg-traffic-accident-check": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-pkg-year-end-tax-check": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-police-penalty": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-power-bill": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-resident-registration": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-resident-registration-cho": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-social-insurance-workplace": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-standard-pay-history": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-tax-biz-bundle": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-tax-bundle": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-tax-clearance-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-tax-payment-history": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
