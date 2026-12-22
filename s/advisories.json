@@ -10005,5 +10005,152 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.geoffreyemerson/singularity-weekly": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-mortgage-loan": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-bundle": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-career-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-career-history": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-cert-bundle": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-contribution-unpaid-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-deduction-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-insolvency-bundle": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-join-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-join-history": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-lump-sum-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-member-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-paid-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-pension-payment-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-pension-tax-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-nps-rehabilitation-cert": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-parking-fine-target": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-passport-history": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-passport-status": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-pccc": {
+  "checked": "2026-12-22",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
