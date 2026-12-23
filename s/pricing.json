@@ -31223,5 +31223,235 @@
  "bot.sipi/agent-prechecks": {
   "url": "https://sipiteno.com/pricing",
   "checked": "2026-12-23"
+ },
+ "ai.askmiles/catalog": {
+  "url": "https://askmiles.ai/pricing",
+  "checked": "2026-12-23"
+ },
+ "ai.askmiles/wallet": {
+  "url": "https://askmiles.ai/pricing",
+  "checked": "2026-12-23"
+ },
+ "ai.bizplug/consulting.rethink-labs": {
+  "checked": "2026-12-23"
+ },
+ "ai.bramwell/bramwell": {
+  "url": "https://bramwell.ai/pricing/",
+  "checked": "2026-12-23"
+ },
+ "ai.coverchecker/coverchecker": {
+  "checked": "2026-12-23"
+ },
+ "ai.creaitor/creaitor": {
+  "url": "https://www.creaitor.ai/pricing",
+  "checked": "2026-12-23"
+ },
+ "ai.datafuel/scraping-api": {
+  "checked": "2026-12-23"
+ },
+ "ai.emdad/emdad": {
+  "checked": "2026-12-23"
+ },
+ "ai.groas/groas": {
+  "url": "https://groas.com/pricing",
+  "checked": "2026-12-23"
+ },
+ "ai.lockeddoor/roofrover-home-scan": {
+  "url": "https://tryroofrover.com/pricing",
+  "checked": "2026-12-23"
+ },
+ "ai.mailconnect/mail": {
+  "checked": "2026-12-23"
+ },
+ "ai.medarion/medarion": {
+  "url": "https://medarion.ai/pricing",
+  "checked": "2026-12-23"
+ },
+ "ai.narratv/gsd": {
+  "checked": "2026-12-23"
+ },
+ "ai.nurax/nurax-mcp": {
+  "checked": "2026-12-23"
+ },
+ "ai.opson/free-calculators": {
+  "url": "https://opson.ai/pricing",
+  "checked": "2026-12-23"
+ },
+ "ai.pagetag/qr": {
+  "checked": "2026-12-23"
+ },
+ "ai.palmio/marches-publics": {
+  "checked": "2026-12-23"
+ },
+ "ai.seedancecalculator/seedance-prices": {
+  "checked": "2026-12-23"
+ },
+ "ai.sentinelbot/docs": {
+  "checked": "2026-12-23"
+ },
+ "ai.strongly/strongly": {
+  "checked": "2026-12-23"
+ },
+ "ai.supergood/mcp": {
+  "checked": "2026-12-23"
+ },
+ "ai.textile-designer/mcp": {
+  "url": "https://www.textile-designer.ai/pricing",
+  "checked": "2026-12-23"
+ },
+ "ai.torim/torim": {
+  "checked": "2026-12-23"
+ },
+ "ai.withmagic.aiconsultants/ai-payback-finder": {
+  "checked": "2026-12-23"
+ },
+ "app.autodispo/autodispo-mrp": {
+  "checked": "2026-12-23"
+ },
+ "app.cardexia/cardexia": {
+  "checked": "2026-12-23"
+ },
+ "app.changelore/changelore": {
+  "checked": "2026-12-23"
+ },
+ "app.conclu/conclu": {
+  "url": "https://conclu.app/pricing",
+  "checked": "2026-12-23"
+ },
+ "app.escuchame/escuchame": {
+  "url": "https://escuchame.app/pricing/",
+  "checked": "2026-12-23"
+ },
+ "app.fitarchive/fitarchive": {
+  "url": "https://fitarchive.app/pricing/",
+  "checked": "2026-12-23"
+ },
+ "app.mailleash/mailleash": {
+  "checked": "2026-12-23"
+ },
+ "app.qkqr/quickqr": {
+  "checked": "2026-12-23"
+ },
+ "app.showsourcing/calculators": {
+  "url": "https://showsourcing.app/pricing",
+  "checked": "2026-12-23"
+ },
+ "app.socialgrow/instagram": {
+  "url": "https://socialgrow.app/pricing/",
+  "checked": "2026-12-23"
+ },
+ "app.sonumly/sonumly": {
+  "checked": "2026-12-23"
+ },
+ "app.sportsapi/sportsapi": {
+  "url": "https://sportsapi.app/pricing",
+  "checked": "2026-12-23"
+ },
+ "app.sublive/sublive": {
+  "url": "https://sublive.app/pricing",
+  "checked": "2026-12-23"
+ },
+ "app.syndera/syndera": {
+  "checked": "2026-12-23"
+ },
+ "app.thesiddur/siddur": {
+  "checked": "2026-12-23"
+ },
+ "app.trybearings/bearings": {
+  "checked": "2026-12-23"
+ },
+ "app.velvetloop/mcp": {
+  "url": "https://velvetloop.app/pricing",
+  "checked": "2026-12-23"
+ },
+ "app.vercel.agentpact-kappa/agentpact": {
+  "checked": "2026-12-23"
+ },
+ "app.vercel.postbills/postbills": {
+  "checked": "2026-12-23"
+ },
+ "app.wisdomplatform/public-guides": {
+  "checked": "2026-12-23"
+ },
+ "ar.balances/cierre-de-balance": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.accountant/argentina-accounting": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.buenosairescontable/caba-y-gba": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.cfo/direccion-financiera": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.contadorcaba/ciudad-de-buenos-aires": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.contadorcorporativo/temas-corporativos": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.contadorpyme/guias-pyme": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.controlhorario/control-horario": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.estadoscontables/presentacion-de-balances": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.lacontadora/monotributo": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.legajodigital/legajo-del-empleado": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.librosueldosdigital/manual": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.liquidadordesueldos/recibo-de-sueldo": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.losliquidadores/regularizacion-laboral": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.relojdepersonal/reloj-de-personal": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.servicioscontables/guias-contables": {
+  "checked": "2026-12-23"
+ },
+ "ar.com.taxpayroll/impuestos-sobre-la-nomina": {
+  "checked": "2026-12-23"
+ },
+ "ar.contadorpublico/documentos-con-firma": {
+  "checked": "2026-12-23"
+ },
+ "ar.contadorvirtual/exportacion-de-servicios": {
+  "checked": "2026-12-23"
+ },
+ "ar.eecc/estados-contables": {
+  "checked": "2026-12-23"
+ },
+ "ar.net.balance/lectura-de-balances": {
+  "checked": "2026-12-23"
+ },
+ "ar.net.ceo/gerenciamiento": {
+  "checked": "2026-12-23"
+ },
+ "ar.net.contador/impuestos-personales": {
+  "checked": "2026-12-23"
+ },
+ "ar.net.contadoronline/contador-online": {
+  "checked": "2026-12-23"
+ },
+ "ar.net.entrepreneur/para-emprender": {
+  "checked": "2026-12-23"
+ },
+ "ar.net.estudiocontable/obligaciones-societarias": {
+  "checked": "2026-12-23"
+ },
+ "ar.net.sociedades/tipos-societarios": {
+  "checked": "2026-12-23"
  }
 }

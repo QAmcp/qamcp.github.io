@@ -10446,5 +10446,132 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.mailconnect/mail": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.nurax/nurax-mcp": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.textile-designer/mcp": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.apick/identi-card-image3": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identi-card-image4": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identi-card-image5": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/identity-document-passport": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/image-batch-create": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/image-batch-result": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/image-batch-status": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.autodispo/autodispo-mrp": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.botpods/platform": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.commandcore/commandcore": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.conclu/conclu": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.crawlie/crawlie": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.earthandhound/earth-and-hound": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.flaim/mcp": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.getjynx/jynx": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }

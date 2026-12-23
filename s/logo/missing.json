@@ -2508,5 +2508,13 @@
  "ar.uba.fi.lanet-vi/lanet-vi": "2026-12-23",
  "ar.uba.fi.netcores/netcores": "2026-12-23",
  "art.frequensee/labs": "2026-12-23",
- "bot.sipi/agent-prechecks": "2026-12-23"
+ "bot.sipi/agent-prechecks": "2026-12-23",
+ "ai.sentinelbot/docs": "2026-12-23",
+ "app.autodispo/autodispo-mrp": "2026-12-23",
+ "app.fitarchive/fitarchive": "2026-12-23",
+ "app.socialgrow/instagram": "2026-12-23",
+ "app.syndera/syndera": "2026-12-23",
+ "app.vercel.agentpact-kappa/agentpact": "2026-12-23",
+ "app.vercel.postbills/postbills": "2026-12-23",
+ "app.wisdomplatform/public-guides": "2026-12-23"
 }
