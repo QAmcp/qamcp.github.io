@@ -10299,5 +10299,152 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.3droomdesign/3droomdesign-mcp": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-tax-return-history": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-tax-return-pdf": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-tech-cert-verify": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-vat-tax-base-cert": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-vehicle-history": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-vehicle-owner-verify": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-vehicle-register-doc": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-wage-income-statement": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-watermark": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/get-withholding-submit-history": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/google-maps-search": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/google-news-search": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/google-rank-check": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/google-shopping-search": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/hide-rrn": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/hipass-unpaid": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/hiring-signal": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/holiday-info": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/housing-finance": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/html-to-pdf": {
+  "checked": "2026-12-23",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
