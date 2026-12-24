@@ -10573,5 +10573,117 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.loopling/ai-video-generator": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.singletenant/vendors": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.yito/yito-mcp": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/bundle-lookup": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/commerce-toolkit": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/crm-toolkit": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/erp-toolkit": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/hr-toolkit": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/intranet-toolkit": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.consc/guestbook": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.getrii/rii": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.gingerguide/catalog": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.grid-hub/gridhub": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.grow8/grow8": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.heyrank/heyrank": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.horcrux/mcp": {
+  "checked": "2026-12-24",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
