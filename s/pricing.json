@@ -31695,5 +31695,189 @@
  },
  "au.com.merchantfee/card-fees": {
   "checked": "2026-12-24"
+ },
+ "ai.1mv/1mv": {
+  "url": "https://1mv.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "ai.alwaysright/alwaysright": {
+  "checked": "2026-12-24"
+ },
+ "ai.asientos/asientos": {
+  "checked": "2026-12-24"
+ },
+ "ai.boxfor/boxfor": {
+  "checked": "2026-12-24"
+ },
+ "ai.careerinsurance/job-search": {
+  "url": "https://careerinsurance.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "ai.cofria/extract": {
+  "checked": "2026-12-24"
+ },
+ "ai.gaibra/gaibra": {
+  "checked": "2026-12-24"
+ },
+ "ai.handoff/mcp": {
+  "url": "https://www.handoff.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "ai.ipages/ipages": {
+  "checked": "2026-12-24"
+ },
+ "ai.limefizz/limefizz": {
+  "url": "https://www.limefizz.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "ai.linkassist.app/linkassist": {
+  "url": "https://linkassist.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "ai.oathbreaker/oathbreaker": {
+  "url": "https://oathbreaker.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "ai.parcelio/parcelio": {
+  "url": "https://parcelio.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "ai.social-api/socialapi": {
+  "url": "https://social-api.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "ai.socialscraper/socialscraper": {
+  "url": "https://socialscraper.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "ai.sparkey/research-benchmark": {
+  "checked": "2026-12-24"
+ },
+ "ai.talkgen/talkgenai": {
+  "checked": "2026-12-24"
+ },
+ "ai.threadory/threadory": {
+  "url": "https://threadory.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "ai.vinobuzz/vinobuzz-mcp": {
+  "checked": "2026-12-24"
+ },
+ "ai.zentrik/mcp": {
+  "url": "https://zentrik.ai/pricing",
+  "checked": "2026-12-24"
+ },
+ "am.acts/legal-acts": {
+  "checked": "2026-12-24"
+ },
+ "app.apph/shotclue": {
+  "checked": "2026-12-24"
+ },
+ "app.arrigo/esim": {
+  "checked": "2026-12-24"
+ },
+ "app.baclet/mcp": {
+  "checked": "2026-12-24"
+ },
+ "app.brightturn/brightturn": {
+  "checked": "2026-12-24"
+ },
+ "app.cantelle/follow-up-calculators": {
+  "checked": "2026-12-24"
+ },
+ "app.crisisboard/crisisboard": {
+  "checked": "2026-12-24"
+ },
+ "app.fdagent/fdagent": {
+  "checked": "2026-12-24"
+ },
+ "app.hostronaut/hostronaut": {
+  "url": "https://hostronaut.app/pricing",
+  "checked": "2026-12-24"
+ },
+ "app.kalance/kalance": {
+  "checked": "2026-12-24"
+ },
+ "app.karoona/karoona": {
+  "checked": "2026-12-24"
+ },
+ "app.labelpdf/mcp": {
+  "checked": "2026-12-24"
+ },
+ "app.mindhold/mindhold": {
+  "checked": "2026-12-24"
+ },
+ "app.monolytics/mcp": {
+  "url": "https://monolytics.app/pricing/",
+  "checked": "2026-12-24"
+ },
+ "app.mottie/mottie": {
+  "checked": "2026-12-24"
+ },
+ "app.opendatax/recalls": {
+  "checked": "2026-12-24"
+ },
+ "app.pintak/pintak": {
+  "url": "https://pintak.app/pricing",
+  "checked": "2026-12-24"
+ },
+ "app.queber/queber": {
+  "url": "https://queber.app/plans",
+  "checked": "2026-12-24"
+ },
+ "app.rebots/rebots": {
+  "checked": "2026-12-24"
+ },
+ "app.repliqo/mcp": {
+  "url": "https://repliqo.app/pricing",
+  "checked": "2026-12-24"
+ },
+ "app.runmap/runs": {
+  "checked": "2026-12-24"
+ },
+ "app.sagah/sagah": {
+  "checked": "2026-12-24"
+ },
+ "app.screenies/screenies": {
+  "url": "https://screenies.app/pricing",
+  "checked": "2026-12-24"
+ },
+ "app.signature-generator/signature-generator-app": {
+  "checked": "2026-12-24"
+ },
+ "app.slidepost/slidepost": {
+  "checked": "2026-12-24"
+ },
+ "app.streetalpha/streetalpha": {
+  "url": "https://streetalpha.app/pricing",
+  "checked": "2026-12-24"
+ },
+ "app.terraplot/solar-panel-data": {
+  "checked": "2026-12-24"
+ },
+ "app.vercel.code-database-agents/structural-codes": {
+  "checked": "2026-12-24"
+ },
+ "app.vercel.tsukaeru-check/campaign-lift": {
+  "checked": "2026-12-24"
+ },
+ "app.vercel.tsukaeru-check/japan-condo-buyer": {
+  "checked": "2026-12-24"
+ },
+ "app.virtis/virtis": {
+  "url": "https://virtis.app/pricing",
+  "checked": "2026-12-24"
+ },
+ "app.workbits/workbits": {
+  "checked": "2026-12-24"
+ },
+ "au.australianmortgagecompare/site": {
+  "checked": "2026-12-24"
+ },
+ "au.australiantaxcalc/site": {
+  "checked": "2026-12-24"
+ },
+ "au.com.australiatradieinsurance/site": {
+  "checked": "2026-12-24"
  }
 }
