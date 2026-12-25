@@ -10784,5 +10784,76 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.aizona/directory": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.getaron/aron-dental-tools": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.heyditto/ditto-memory": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.aisaaskit/docs": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.goodstar/chinese-astrology": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.insightsocial/insightsocial": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.knoqra/knoqra": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.koati/koati": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.mathboard/mathboard": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.messagingme/whatsapp": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }

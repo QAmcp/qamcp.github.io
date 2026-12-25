@@ -32064,5 +32064,126 @@
  },
  "art.offprompt/off-prompt": {
   "checked": "2026-12-25"
+ },
+ "ae.lipslay/concierge": {
+  "url": "https://lipslay.ae/plans",
+  "checked": "2026-12-25"
+ },
+ "ai.ariko/ariko": {
+  "checked": "2026-12-25"
+ },
+ "ai.astra3d/astra3d": {
+  "url": "https://astra3d.ai/pricing",
+  "checked": "2026-12-25"
+ },
+ "ai.blurbly/creative-studio": {
+  "url": "https://blurbly.ai/pricing",
+  "checked": "2026-12-25"
+ },
+ "ai.bookplease/book-please": {
+  "checked": "2026-12-25"
+ },
+ "ai.everythingdashboard/roaster": {
+  "checked": "2026-12-25"
+ },
+ "ai.getaron/aron-dental-tools": {
+  "url": "https://getaron.ai/pricing",
+  "checked": "2026-12-25"
+ },
+ "ai.gmp/logger": {
+  "checked": "2026-12-25"
+ },
+ "ai.gmp/smartdash": {
+  "checked": "2026-12-25"
+ },
+ "ai.grumpyboss/desk": {
+  "url": "https://grumpyboss.ai/pricing/",
+  "checked": "2026-12-25"
+ },
+ "ai.heyditto/ditto-memory": {
+  "url": "https://heyditto.ai/pricing",
+  "checked": "2026-12-25"
+ },
+ "ai.oweright/irs-letters": {
+  "url": "https://www.oweright.ai/pricing",
+  "checked": "2026-12-25"
+ },
+ "ai.pankow/pankow": {
+  "checked": "2026-12-25"
+ },
+ "ai.protopact/uae-vat-decision-13": {
+  "checked": "2026-12-25"
+ },
+ "ai.tailcoat/tailcoat-ledger": {
+  "checked": "2026-12-25"
+ },
+ "ai.tryleap/leap": {
+  "url": "https://www.tryleap.ai/pricing",
+  "checked": "2026-12-25"
+ },
+ "ai.zetaloop/chase": {
+  "checked": "2026-12-25"
+ },
+ "app.aisaaskit/docs": {
+  "url": "https://aisaaskit.app/pricing",
+  "checked": "2026-12-25"
+ },
+ "app.cakelab/cakelab": {
+  "checked": "2026-12-25"
+ },
+ "app.fypa/id": {
+  "checked": "2026-12-25"
+ },
+ "app.getproposa/proposa": {
+  "checked": "2026-12-25"
+ },
+ "app.illustration.www/studio": {
+  "checked": "2026-12-25"
+ },
+ "app.maako/maako": {
+  "checked": "2026-12-25"
+ },
+ "app.messagingme/whatsapp": {
+  "checked": "2026-12-25"
+ },
+ "app.netlify.rowlark/shopify-products": {
+  "checked": "2026-12-25"
+ },
+ "app.optioncompass/mcp": {
+  "url": "https://optioncompass.app/pricing",
+  "checked": "2026-12-25"
+ },
+ "app.orbit-research/orbit": {
+  "url": "https://orbit-research.app/pricing/",
+  "checked": "2026-12-25"
+ },
+ "app.postkon/postkon": {
+  "url": "https://postkon.app/pricing",
+  "checked": "2026-12-25"
+ },
+ "app.profit-calculator/profit-calculator-app": {
+  "checked": "2026-12-25"
+ },
+ "app.promptsight/store-check": {
+  "checked": "2026-12-25"
+ },
+ "app.quadrio/defi-mcp": {
+  "checked": "2026-12-25"
+ },
+ "app.spielwirbel/spielwirbel": {
+  "checked": "2026-12-25"
+ },
+ "app.tengi/tengi": {
+  "url": "https://tengi.app/pricing",
+  "checked": "2026-12-25"
+ },
+ "app.vercel.cardmargin-tools/cardmargin": {
+  "checked": "2026-12-25"
+ },
+ "app.vercel.quiltproof-tools/quiltproof": {
+  "checked": "2026-12-25"
+ },
+ "app.vercel.teachscout-tools/teachscout": {
+  "checked": "2026-12-25"
  }
 }
