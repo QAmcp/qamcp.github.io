@@ -10685,5 +10685,104 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.1mv/1mv": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.boxfor/boxfor": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.dabyte.mesh/capsulenet": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.doad/tiktok-ads": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.ipages/ipages": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.luroa/luroa-mcp": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.oathbreaker/oathbreaker": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.social-api/socialapi": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.zentrik/mcp": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/bank-hana": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/bank-ibk": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/bank-kb": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/bank-nh": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/bank-shinhan": {
+  "checked": "2026-12-25",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
