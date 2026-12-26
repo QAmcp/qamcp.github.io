@@ -10855,5 +10855,68 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ac.newscience/clinical-evidence": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.homouniversalis/kya": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.homouniversalis/kya-know-your-agent-mandate-charter-w3c-vc-eu-ai-act-cra-sbom-ros2-shadow-mcp-firewall": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.koivo/koivo-mcp": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.nexusinbox/inbox": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.suprsonic/b2b-email-enrichment": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.suprsonic/voice-tts-stt": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.suprsonic/web-search-scrape": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.orbit-research/orbit": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
