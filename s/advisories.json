@@ -10918,5 +10918,138 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ac.newscience/fda-complete-response-letters": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ac.newscience/pdufa-calendar": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.corebee/corebee": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.diagramzu/mcp": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.doffice/office": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.enginy/mcp": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.graphwiz/mcp": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/bank-woori": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-bccard": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-hana": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-hanacard": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-hyundaicard": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-ibk": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-kbcard": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-lottecard": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-nhcard": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-samsungcard": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-shinhan": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-shinhancard": {
+  "checked": "2026-12-26",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }

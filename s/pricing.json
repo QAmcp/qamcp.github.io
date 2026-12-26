@@ -32322,5 +32322,194 @@
  },
  "com.attestwire/en16931": {
   "checked": "2026-12-26"
+ },
+ "ac.newscience/fda-complete-response-letters": {
+  "url": "https://newscience.ac/pricing",
+  "checked": "2026-12-26"
+ },
+ "ac.newscience/pdufa-calendar": {
+  "url": "https://newscience.ac/pricing",
+  "checked": "2026-12-26"
+ },
+ "ai.bylayer/bylayer-dwg": {
+  "checked": "2026-12-26"
+ },
+ "ai.chatmood/chatmood": {
+  "url": "https://chatmood.ai/pricing",
+  "checked": "2026-12-26"
+ },
+ "ai.clawcrm/clawcrm": {
+  "url": "https://clawcrm.ai/pricing",
+  "checked": "2026-12-26"
+ },
+ "ai.corebee/corebee": {
+  "url": "https://corebee.ai/simple-predictable-pricing",
+  "checked": "2026-12-26"
+ },
+ "ai.diagramzu/mcp": {
+  "url": "https://diagramzu.ai/pricing",
+  "checked": "2026-12-26"
+ },
+ "ai.doffice/office": {
+  "checked": "2026-12-26"
+ },
+ "ai.enginy/mcp": {
+  "url": "https://www.enginy.ai/pricing",
+  "checked": "2026-12-26"
+ },
+ "ai.fashionframe/personal-fashion": {
+  "url": "https://fashionframe.ai/pricing",
+  "checked": "2026-12-26"
+ },
+ "ai.graphwiz/mcp": {
+  "checked": "2026-12-26"
+ },
+ "ai.makegame/assets": {
+  "checked": "2026-12-26"
+ },
+ "ai.overchat/overchat": {
+  "url": "https://overchat.ai/pricing",
+  "checked": "2026-12-26"
+ },
+ "ai.songpilot/game-audio": {
+  "url": "https://songpilot.ai/pricing/",
+  "checked": "2026-12-26"
+ },
+ "ai.storysku/mcp": {
+  "url": "https://storysku.ai/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.adplug/google-ads-mcp": {
+  "url": "https://adplug.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.adplug/google-analytics-mcp": {
+  "url": "https://adplug.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.adplug/google-search-console-mcp": {
+  "url": "https://adplug.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.adplug/linkedin-ads-mcp": {
+  "url": "https://adplug.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.adplug/meta-ads-mcp": {
+  "url": "https://adplug.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.adplug/ppc-ads-mcp": {
+  "url": "https://adplug.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.aerifi/aerifi": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/bank-woori": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-bccard": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-hana": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-hanacard": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-hyundaicard": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-ibk": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-kbcard": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-lottecard": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-nhcard": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-samsungcard": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-shinhan": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-shinhancard": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-woori": {
+  "checked": "2026-12-26"
+ },
+ "app.apick/card-wooricard": {
+  "checked": "2026-12-26"
+ },
+ "app.dotally/dotally": {
+  "url": "https://www.dotally.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.fellowmakers/landscape": {
+  "checked": "2026-12-26"
+ },
+ "app.klipix/klipix": {
+  "checked": "2026-12-26"
+ },
+ "app.knowhaus/estimates": {
+  "checked": "2026-12-26"
+ },
+ "app.launchpost/scout": {
+  "checked": "2026-12-26"
+ },
+ "app.nokfi/nokfi": {
+  "url": "https://nokfi.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.planifly/mcp": {
+  "url": "https://planifly.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.poke402/poke402": {
+  "checked": "2026-12-26"
+ },
+ "app.prospectflow/prospectflow": {
+  "url": "https://prospectflow.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "app.rolecad/rolecad": {
+  "checked": "2026-12-26"
+ },
+ "app.rt/connector": {
+  "url": "https://rt.app/pricing/",
+  "checked": "2026-12-26"
+ },
+ "app.secondshowing/listing-video-rules": {
+  "checked": "2026-12-26"
+ },
+ "app.sourcemode/sourcemode": {
+  "checked": "2026-12-26"
+ },
+ "app.vercel.mapfood/singapore-food-guide": {
+  "checked": "2026-12-26"
+ },
+ "app.xranks/xranks": {
+  "url": "https://xranks.app/pricing",
+  "checked": "2026-12-26"
+ },
+ "ar.tendeo/mcp": {
+  "checked": "2026-12-26"
+ },
+ "art.lightbrush.api/lightbrush-gpu": {
+  "checked": "2026-12-26"
+ },
+ "au.babyandtoddler/site": {
+  "checked": "2026-12-26"
+ },
+ "au.buygiftcards/site": {
+  "url": "https://buygiftcards.au/christmas-gifts-for-clients",
+  "checked": "2026-12-26"
  }
 }
