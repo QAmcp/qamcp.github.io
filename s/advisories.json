@@ -11051,5 +11051,75 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ac.newscience/biotech-catalyst-calendar": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ac.newscience/clinical-trial-readouts": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.crabtalk/mcp": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.crawlhub/mcp": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.sosoapi/sosoapi": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.svodno/svodno": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.svodno/svodno-read": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-woori": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.apick/card-wooricard": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.huoye/huoye": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
