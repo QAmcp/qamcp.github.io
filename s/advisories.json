@@ -11121,5 +11121,54 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ac.newscience/biotech-acquisitions-2026": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ac.newscience/biotech-watchlist": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ac.newscience/jpm-healthcare-conference-2027": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ac.newscience/trial-delays": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.associatepro/associatepro": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.xcognito/energy-evidence": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.paran.ascdocket/ascdocket": {
+  "checked": "2026-12-27",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }

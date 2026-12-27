@@ -32903,5 +32903,205 @@
  },
  "club.yachthub/yachthub": {
   "checked": "2026-12-27"
+ },
+ "ac.newscience/biotech-acquisitions-2026": {
+  "url": "https://newscience.ac/pricing",
+  "checked": "2026-12-27"
+ },
+ "ac.newscience/biotech-watchlist": {
+  "url": "https://newscience.ac/pricing",
+  "checked": "2026-12-27"
+ },
+ "ac.newscience/jpm-healthcare-conference-2027": {
+  "url": "https://newscience.ac/pricing",
+  "checked": "2026-12-27"
+ },
+ "ac.newscience/trial-delays": {
+  "url": "https://newscience.ac/pricing",
+  "checked": "2026-12-27"
+ },
+ "ae.wiro/wiro": {
+  "url": "https://wiro.ae/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.88bookings/88bookings": {
+  "url": "https://88bookings.ai/pricing/",
+  "checked": "2026-12-27"
+ },
+ "ai.anytutor/anytutor": {
+  "url": "https://anytutor.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.associatepro/associatepro": {
+  "url": "https://associatepro.ai/pricing/",
+  "checked": "2026-12-27"
+ },
+ "ai.bideasy/india-tenders": {
+  "url": "https://tenders.infralens.in/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.botsgo/plaza": {
+  "checked": "2026-12-27"
+ },
+ "ai.cantelia/cantelia": {
+  "url": "https://cantelia.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.commonquant/stock-research": {
+  "url": "https://commonquant.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.lockeddoor/ayp": {
+  "url": "https://ayp.lockeddoor.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.lockeddoor/homebot": {
+  "url": "https://homebot.lockeddoor.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.lockeddoor/permitbot": {
+  "url": "https://permitbot.lockeddoor.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.lockeddoor/zoningbot": {
+  "url": "https://zoningbot.lockeddoor.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.lursa/lursa": {
+  "url": "https://app.lursa.ai/plans",
+  "checked": "2026-12-27"
+ },
+ "ai.mentionx/mentionx": {
+  "url": "https://mentionx.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.mnki/architecture-cad": {
+  "url": "https://mnki.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.mocomoco/livewhisper": {
+  "checked": "2026-12-27"
+ },
+ "ai.mocomoco/mocovoice": {
+  "checked": "2026-12-27"
+ },
+ "ai.museon.api/social-growth": {
+  "checked": "2026-12-27"
+ },
+ "ai.needlesearch.files/united-files": {
+  "checked": "2026-12-27"
+ },
+ "ai.noveum/noveum": {
+  "url": "https://noveum.ai/en/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.ripae/directory": {
+  "url": "https://ripae.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.slayable/book-launchpad": {
+  "checked": "2026-12-27"
+ },
+ "ai.teriyaki/builder": {
+  "url": "https://teriyaki.ai/en/pricing/",
+  "checked": "2026-12-27"
+ },
+ "ai.terra-lab/terralab": {
+  "url": "https://terra-lab.ai/pricing",
+  "checked": "2026-12-27"
+ },
+ "ai.xcognito/energy-evidence": {
+  "checked": "2026-12-27"
+ },
+ "app.chefchop/chef-chop": {
+  "url": "https://chefchop.app/pricing",
+  "checked": "2026-12-27"
+ },
+ "app.dbhost/docs": {
+  "url": "https://dbhost.app/pricing",
+  "checked": "2026-12-27"
+ },
+ "app.drinkmixr/drinkmixr": {
+  "url": "https://drinkmixr.app/pricing",
+  "checked": "2026-12-27"
+ },
+ "app.fangblenny/fangblenny": {
+  "checked": "2026-12-27"
+ },
+ "app.feduchi/household": {
+  "checked": "2026-12-27"
+ },
+ "app.feduchi/website": {
+  "checked": "2026-12-27"
+ },
+ "app.matchthemovie/mcp": {
+  "checked": "2026-12-27"
+ },
+ "app.paldari/paldari": {
+  "checked": "2026-12-27"
+ },
+ "app.postunit/linkedin-posts": {
+  "checked": "2026-12-27"
+ },
+ "app.railway.up.market-validation-production/autogenesis": {
+  "checked": "2026-12-27"
+ },
+ "app.rwalp/rwalp-mcp": {
+  "url": "https://rwalp.app/pricing",
+  "checked": "2026-12-27"
+ },
+ "app.waymail/waymail": {
+  "url": "https://waymail.app/pricing",
+  "checked": "2026-12-27"
+ },
+ "app.ygift/ygift": {
+  "checked": "2026-12-27"
+ },
+ "app.zooza/mcp-server": {
+  "checked": "2026-12-27"
+ },
+ "au.classroomresources/site": {
+  "url": "https://classroomresources.au/for-teachers",
+  "checked": "2026-12-27"
+ },
+ "au.com.buyartonline/site": {
+  "checked": "2026-12-27"
+ },
+ "au.com.facadia/facadia": {
+  "checked": "2026-12-27"
+ },
+ "au.com.ministryofgems/gemmology": {
+  "checked": "2026-12-27"
+ },
+ "biz.separator/whatsapp-broadcast": {
+  "checked": "2026-12-27"
+ },
+ "biz.sri-test/verifier": {
+  "checked": "2026-12-27"
+ },
+ "bot.grok.apps.perprates/perprates": {
+  "checked": "2026-12-27"
+ },
+ "br.com.familianegro/familia-negro": {
+  "checked": "2026-12-27"
+ },
+ "br.com.rentu/imoveis": {
+  "checked": "2026-12-27"
+ },
+ "br.com.reservadigital/reservas": {
+  "checked": "2026-12-27"
+ },
+ "bz.ironic/ironic": {
+  "checked": "2026-12-27"
+ },
+ "ch.openparldata/parliament-data": {
+  "checked": "2026-12-27"
+ },
+ "chat.amasma/amasma": {
+  "url": "https://amasma.chat/pricing",
+  "checked": "2026-12-27"
+ },
+ "cl.synaptechspa/reservas": {
+  "checked": "2026-12-27"
  }
 }
