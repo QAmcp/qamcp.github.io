@@ -11170,5 +11170,89 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ac.newscience/biotech-licensing-deals-2026": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ac.newscience/biotech-stock-screener": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ac.newscience/clinical-trial-failures-2026": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ac.newscience/drugs-in-development": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ac.newscience/expected-trial-results": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ac.newscience/nct-to-pubmed": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.cookiy/cookiy": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.portablecontext/pcd": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.runsby.www/runsby-mcp": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.vibefather/vibefather": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.cashtin/cashtin": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.getdayleaf/dayleaf": {
+  "checked": "2026-12-28",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
