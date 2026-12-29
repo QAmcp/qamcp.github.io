@@ -11254,5 +11254,96 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.clink/agent-pay-plugin": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.fluum/mcp": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.interviewchamp/interviewchamp-prep": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.kavela/app-builder-deploy-hosting": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.timehack/timehack": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.timehack/timehack-code": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.w3gpt/solidity": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.wandesk/wandesk": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.yila/yila-academic-mcp": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.yomogi/yomogi-mcp": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.counterhand/woocommerce": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.crewforce/crewforce": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.handroll/handroll": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }

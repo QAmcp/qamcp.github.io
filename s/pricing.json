@@ -33671,5 +33671,211 @@
  },
  "at.kuetech.backtesttrace/backtesttrace": {
   "checked": "2026-12-29"
+ },
+ "ac.newscience/biotech-fund-holdings": {
+  "url": "https://newscience.ac/pricing",
+  "checked": "2026-12-29"
+ },
+ "ac.newscience/biotechs-seeking-partners": {
+  "url": "https://newscience.ac/pricing",
+  "checked": "2026-12-29"
+ },
+ "ac.newscience/clinical-trial-leads": {
+  "url": "https://newscience.ac/pricing",
+  "checked": "2026-12-29"
+ },
+ "ai.artistik/artistik": {
+  "url": "https://artistik.ai/pricing",
+  "checked": "2026-12-29"
+ },
+ "ai.beiker/cloud": {
+  "checked": "2026-12-29"
+ },
+ "ai.beiker/cloud-rag": {
+  "checked": "2026-12-29"
+ },
+ "ai.clink/agent-pay-plugin": {
+  "checked": "2026-12-29"
+ },
+ "ai.fivedegrees/fived": {
+  "checked": "2026-12-29"
+ },
+ "ai.lister/rankings": {
+  "checked": "2026-12-29"
+ },
+ "ai.mocklive/mocklive": {
+  "url": "https://mocklive.ai/pricing",
+  "checked": "2026-12-29"
+ },
+ "ai.outpass/outpass": {
+  "checked": "2026-12-29"
+ },
+ "ai.picot/picot": {
+  "url": "https://picot.ai/pricing",
+  "checked": "2026-12-29"
+ },
+ "ai.synexa/models": {
+  "url": "https://synexa.ai/pricing",
+  "checked": "2026-12-29"
+ },
+ "ai.testee/testee-ai": {
+  "url": "https://testee.ai/pricing",
+  "checked": "2026-12-29"
+ },
+ "ai.timehack/timehack": {
+  "checked": "2026-12-29"
+ },
+ "ai.timehack/timehack-code": {
+  "checked": "2026-12-29"
+ },
+ "ai.w3gpt/solidity": {
+  "checked": "2026-12-29"
+ },
+ "ai.wandesk/wandesk": {
+  "checked": "2026-12-29"
+ },
+ "ai.yila/yila-academic-mcp": {
+  "checked": "2026-12-29"
+ },
+ "app.askpull/mcp": {
+  "checked": "2026-12-29"
+ },
+ "app.asoon/asoon": {
+  "checked": "2026-12-29"
+ },
+ "app.brigly/brigly": {
+  "url": "https://brigly.app/pricing",
+  "checked": "2026-12-29"
+ },
+ "app.buildmybox/calculator": {
+  "checked": "2026-12-29"
+ },
+ "app.classactionhero/uk-companies": {
+  "checked": "2026-12-29"
+ },
+ "app.clipsie/twitch-clips": {
+  "url": "https://clipsie.app/pricing",
+  "checked": "2026-12-29"
+ },
+ "app.counterhand/woocommerce": {
+  "checked": "2026-12-29"
+ },
+ "app.diwaller.get/comment-moderation-guide": {
+  "checked": "2026-12-29"
+ },
+ "app.feedmatic/feedmatic": {
+  "checked": "2026-12-29"
+ },
+ "app.jakesresume/jakesresume": {
+  "url": "https://jakesresume.app/pricing",
+  "checked": "2026-12-29"
+ },
+ "app.labyrinths/labyrinths-app": {
+  "checked": "2026-12-29"
+ },
+ "app.made/made-mcp": {
+  "url": "https://www.made.app/pricing",
+  "checked": "2026-12-29"
+ },
+ "app.netlify.mochi-island/payment-check": {
+  "checked": "2026-12-29"
+ },
+ "app.pearlroll/filters": {
+  "checked": "2026-12-29"
+ },
+ "app.seedwatch/seedwatch": {
+  "url": "https://seedwatch.app/pricing",
+  "checked": "2026-12-29"
+ },
+ "app.skisafe/ski-maps": {
+  "checked": "2026-12-29"
+ },
+ "app.theparsee/hyperliquid-perps": {
+  "url": "https://theparsee.app/pricing",
+  "checked": "2026-12-29"
+ },
+ "app.vercel.tsukaeru-check/ai-mention-change": {
+  "checked": "2026-12-29"
+ },
+ "app.vercel.tvi-foundry/local-check-finder": {
+  "checked": "2026-12-29"
+ },
+ "app.videotoppt/videotoppt": {
+  "url": "https://videotoppt.app/pricing",
+  "checked": "2026-12-29"
+ },
+ "app.websitechangemonitor/website-change-monitor": {
+  "url": "https://websitechangemonitor.app/pricing",
+  "checked": "2026-12-29"
+ },
+ "app.yourwedding/wedding": {
+  "url": "https://yourwedding.app/pricing/",
+  "checked": "2026-12-29"
+ },
+ "ar.misuper/docs": {
+  "checked": "2026-12-29"
+ },
+ "archi.skima/cad": {
+  "checked": "2026-12-29"
+ },
+ "at.firmenbuchsuche/firmenbuchsuche": {
+  "checked": "2026-12-29"
+ },
+ "au.com.touchdrop.mcp/touchdrop-b2b-postcards": {
+  "url": "https://touchdrop.co/guide/pricing",
+  "checked": "2026-12-29"
+ },
+ "au.com.touchdrop.mcp/touchdrop-consumer-postcards": {
+  "url": "https://touchdrop.co/guide/pricing",
+  "checked": "2026-12-29"
+ },
+ "au.itdesk/site": {
+  "checked": "2026-12-29"
+ },
+ "be.skylence/docs": {
+  "checked": "2026-12-29"
+ },
+ "beauty.kagami/color-analysis": {
+  "checked": "2026-12-29"
+ },
+ "biz.agentconcierge/agentvalcon-agent-finder": {
+  "checked": "2026-12-29"
+ },
+ "biz.agentconcierge/agentvalcon-notes": {
+  "checked": "2026-12-29"
+ },
+ "bot.mops/mops": {
+  "url": "https://mops.bot/pricing",
+  "checked": "2026-12-29"
+ },
+ "br.com.demandafutura/demanda-futura": {
+  "checked": "2026-12-29"
+ },
+ "br.com.empregamed/vagas": {
+  "checked": "2026-12-29"
+ },
+ "br.com.gerapix/gerapix": {
+  "checked": "2026-12-29"
+ },
+ "br.com.kobana/finance": {
+  "checked": "2026-12-29"
+ },
+ "br.com.kobana/inbox": {
+  "checked": "2026-12-29"
+ },
+ "br.com.kobana/start": {
+  "checked": "2026-12-29"
+ },
+ "br.com.quartierimoveis.www/imoveis": {
+  "checked": "2026-12-29"
+ },
+ "br.com.trigix.connect/publico": {
+  "checked": "2026-12-29"
+ },
+ "br.com.trustlayers/proof": {
+  "checked": "2026-12-29"
+ },
+ "br.com.vyntralabs/consulta-veicular": {
+  "checked": "2026-12-29"
  }
 }
