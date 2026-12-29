@@ -11345,5 +11345,55 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.atveno/mcp": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.taxmcp/taxmcp": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.veriflied/image-detector": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.vidofy/mcp": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "app.grey/grey": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.hovernotes/hovernotes": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.modovalle/modovalle": {
+  "checked": "2026-12-29",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
