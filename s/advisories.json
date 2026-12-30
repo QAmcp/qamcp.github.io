@@ -11395,5 +11395,55 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.neuroboy/neuroboy-mcp": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": []
+ },
+ "ai.propamp/mcp": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.bemeshlink/bemeshlink": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.nsfc/global-g3-matrix": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.nsfc/health-canada-patent-cliff": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.nsfc/us-canada-loe-arbitrage": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.nsfc/us-eu-loe-arbitrage": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
