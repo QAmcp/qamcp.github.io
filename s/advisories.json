@@ -11445,5 +11445,47 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.neolit/world": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.reelstation/reelstation": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.underheard/research": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.classactionhero/recall-watch": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.isbanned/telegram-ban-shadowban-banned-channel-scam-nsfw-moderation": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.nsfc/us-fda-patent-cliff": {
+  "checked": "2026-12-30",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }

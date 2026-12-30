@@ -34387,5 +34387,269 @@
  },
  "cash.cashcompass/exchange-rates": {
   "checked": "2026-12-30"
+ },
+ "ai.adcue/adcue": {
+  "url": "https://adcue.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.alphamomentum/market-data": {
+  "checked": "2026-12-30"
+ },
+ "ai.caddie-app/caddie": {
+  "checked": "2026-12-30"
+ },
+ "ai.cadomi/cadomi": {
+  "url": "https://www.cadomi.ai/plans",
+  "checked": "2026-12-30"
+ },
+ "ai.datahippo/public-site": {
+  "url": "https://datahippo.ai/pricing/",
+  "checked": "2026-12-30"
+ },
+ "ai.dfirst/dfirst": {
+  "checked": "2026-12-30"
+ },
+ "ai.dragonlair/games": {
+  "checked": "2026-12-30"
+ },
+ "ai.get-ryze/ryze-ai-tools": {
+  "url": "https://www.get-ryze.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.getshake/creators": {
+  "checked": "2026-12-30"
+ },
+ "ai.gtmengine/gtm-engine": {
+  "checked": "2026-12-30"
+ },
+ "ai.kifly/mcp": {
+  "url": "https://kifly.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.kluis/kluis": {
+  "checked": "2026-12-30"
+ },
+ "ai.knock2/knock2": {
+  "url": "https://www.knock2.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.marketingroutine/marketingroutine": {
+  "url": "https://marketingroutine.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.neolit/world": {
+  "checked": "2026-12-30"
+ },
+ "ai.nexteo/nexteo": {
+  "url": "https://www.nexteo.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.nolyn.www/tiktok-instagram-youtube-creator-analytics": {
+  "url": "https://www.nolyn.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.nrlc/visibility": {
+  "url": "https://nrlc.ai/en-us/pricing/",
+  "checked": "2026-12-30"
+ },
+ "ai.opportify/mcp": {
+  "url": "https://www.opportify.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.reelstation/reelstation": {
+  "checked": "2026-12-30"
+ },
+ "ai.shortloom/shortloom": {
+  "url": "https://shortloom.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.skathi/skathi": {
+  "url": "https://skathi.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.skryba/transcription": {
+  "url": "https://skryba.ai/pl/pricing",
+  "checked": "2026-12-30"
+ },
+ "ai.smj.agentjoy/town": {
+  "checked": "2026-12-30"
+ },
+ "ai.trustguru/trustguru": {
+  "checked": "2026-12-30"
+ },
+ "ai.underheard/research": {
+  "checked": "2026-12-30"
+ },
+ "ai.venditi/venditi": {
+  "checked": "2026-12-30"
+ },
+ "ai.wonderful/mcp": {
+  "checked": "2026-12-30"
+ },
+ "ai.zenna/zenna": {
+  "url": "https://zenna.ai/pricing",
+  "checked": "2026-12-30"
+ },
+ "app.adook/adook": {
+  "checked": "2026-12-30"
+ },
+ "app.appxpose/appxpose": {
+  "checked": "2026-12-30"
+ },
+ "app.brandgeo/mcp": {
+  "url": "https://brandgeo.app/en/pricing",
+  "checked": "2026-12-30"
+ },
+ "app.classactionhero/recall-watch": {
+  "checked": "2026-12-30"
+ },
+ "app.commercehook/commercehook": {
+  "url": "https://commercehook.app/pricing/",
+  "checked": "2026-12-30"
+ },
+ "app.digitalcalendar/year-planner": {
+  "checked": "2026-12-30"
+ },
+ "app.gettypeset/typeset": {
+  "checked": "2026-12-30"
+ },
+ "app.isbanned/telegram-ban-shadowban-banned-channel-scam-nsfw-moderation": {
+  "checked": "2026-12-30"
+ },
+ "app.juntio/workout-planner": {
+  "checked": "2026-12-30"
+ },
+ "app.placecard/seating": {
+  "url": "https://placecard.app/plans",
+  "checked": "2026-12-30"
+ },
+ "app.press-radar/pressradar": {
+  "checked": "2026-12-30"
+ },
+ "app.pressies/gift-lists": {
+  "checked": "2026-12-30"
+ },
+ "app.seatisfy/seating-chart": {
+  "checked": "2026-12-30"
+ },
+ "app.snipmunk/snipmunk": {
+  "checked": "2026-12-30"
+ },
+ "app.snowmachine/contractor": {
+  "url": "https://snowmachine.app/pricing",
+  "checked": "2026-12-30"
+ },
+ "app.tripixie/tripixie": {
+  "checked": "2026-12-30"
+ },
+ "app.usecasita/casita": {
+  "url": "https://usecasita.app/pricing",
+  "checked": "2026-12-30"
+ },
+ "app.vercel.innfound/innfound": {
+  "url": "https://innfound.vercel.app/pricing",
+  "checked": "2026-12-30"
+ },
+ "at.baeckereibauer.www/website": {
+  "checked": "2026-12-30"
+ },
+ "au.com.asktender/asktender": {
+  "url": "https://asktender.com.au/pricing/",
+  "checked": "2026-12-30"
+ },
+ "best.productlaunch/productcatalyst": {
+  "checked": "2026-12-30"
+ },
+ "bot.sipi/paidbybots": {
+  "checked": "2026-12-30"
+ },
+ "br.com.billbo/billbo": {
+  "checked": "2026-12-30"
+ },
+ "br.com.ethalia/ethalia": {
+  "checked": "2026-12-30"
+ },
+ "br.com.fixus/fixus": {
+  "checked": "2026-12-30"
+ },
+ "build.reality/reality": {
+  "checked": "2026-12-30"
+ },
+ "cash.pixiu/pixiu": {
+  "checked": "2026-12-30"
+ },
+ "cc.checkleaked/spotify-data": {
+  "url": "https://spotify.checkleaked.cc/pricing",
+  "checked": "2026-12-30"
+ },
+ "cc.nemu/memory": {
+  "url": "https://nemu.cc/pricing",
+  "checked": "2026-12-30"
+ },
+ "cc.nemu/studio-3d-models": {
+  "url": "https://nemu.cc/pricing",
+  "checked": "2026-12-30"
+ },
+ "cc.octocard/octocard": {
+  "checked": "2026-12-30"
+ },
+ "ch.lebediev/eu-tenders-grants": {
+  "checked": "2026-12-30"
+ },
+ "ch.lebediev/swiss-building-energy": {
+  "checked": "2026-12-30"
+ },
+ "ch.lebediev/swiss-data-tools": {
+  "checked": "2026-12-30"
+ },
+ "ch.lebediev/web-security-headers": {
+  "checked": "2026-12-30"
+ },
+ "ch.palmer-immo/swiss-real-estate": {
+  "checked": "2026-12-30"
+ },
+ "ch.prototipo/print": {
+  "checked": "2026-12-30"
+ },
+ "ch.sparklin/sparklin": {
+  "checked": "2026-12-30"
+ },
+ "chat.eccos/whatsapp": {
+  "checked": "2026-12-30"
+ },
+ "cl.it-unit/itunit-lab-mcp": {
+  "checked": "2026-12-30"
+ },
+ "click.ciromaciel/docs": {
+  "checked": "2026-12-30"
+ },
+ "click.ciromaciel/tools": {
+  "checked": "2026-12-30"
+ },
+ "cloud.apex/apex": {
+  "checked": "2026-12-30"
+ },
+ "club.aipool/jobs": {
+  "checked": "2026-12-30"
+ },
+ "club.espirita/diretorio-espirita": {
+  "checked": "2026-12-30"
+ },
+ "club.qpool/jobs": {
+  "checked": "2026-12-30"
+ },
+ "club.robopool/jobs": {
+  "checked": "2026-12-30"
+ },
+ "club.spacepool/jobs": {
+  "checked": "2026-12-30"
+ },
+ "co.gemina/gemina": {
+  "url": "https://www.gemina.co/pricing",
+  "checked": "2026-12-30"
+ },
+ "co.genmagic/ads": {
+  "url": "https://genmagic.co/pricing",
+  "checked": "2026-12-30"
  }
 }
