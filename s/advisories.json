@@ -11487,5 +11487,54 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ac.newscience/scientific-discovery-evaluator": {
+  "checked": "2026-12-31",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.4lines/3d-floor-plans": {
+  "checked": "2026-12-31",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.duobaoyu/mcp": {
+  "checked": "2026-12-31",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.giggy/speech": {
+  "checked": "2026-12-31",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.kfow/kfow": {
+  "checked": "2026-12-31",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.talpy/talpy-mcp": {
+  "checked": "2026-12-31",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.gespann/gespann": {
+  "checked": "2026-12-31",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
