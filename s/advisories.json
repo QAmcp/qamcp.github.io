@@ -11536,5 +11536,33 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.aimodelrouter/video-api": {
+  "checked": "2026-12-31",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.eazyreader/eazyreader": {
+  "checked": "2026-12-31",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.shager/shager": {
+  "checked": "2026-12-31",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.made/made-mcp": {
+  "checked": "2026-12-31",
+  "sources": [
+   "OSV.dev"
+  ],
+  "items": []
  }
 }

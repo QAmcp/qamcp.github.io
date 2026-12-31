@@ -2768,5 +2768,22 @@
  "co.shappe/mcp": "2026-12-31",
  "co.subi/subi": "2026-12-31",
  "co.sydneycruises/sydney-harbour-cruises": "2026-12-31",
- "co.testfair/public-prices": "2026-12-31"
+ "co.testfair/public-prices": "2026-12-31",
+ "ai.aimodelrouter/video-api": "2026-12-31",
+ "ai.rejstrik/mcp": "2026-12-31",
+ "ai.sarton/gcc-clinics": "2026-12-31",
+ "ai.sarton/london-clinics": "2026-12-31",
+ "app.creasebox/creasebox": "2026-12-31",
+ "app.nanocorp.agentconvo/agentconvo": "2026-12-31",
+ "app.whatscook/whatscook": "2026-12-31",
+ "bot.grok.apps.agentboard/agentboard": "2026-12-31",
+ "build.sovrin/sovrin": "2026-12-31",
+ "ch.escortfox/seatfox": "2026-12-31",
+ "cn.zhiweijianji/suzhou-gift-house": "2026-12-31",
+ "co.spreaddesk/spreaddesk": "2026-12-31",
+ "co.vocko/ai-receptionist-pricing": "2026-12-31",
+ "com.act3ai/mcp": "2026-12-31",
+ "com.adflowdigital/calculators": "2026-12-31",
+ "com.afroaigroup/afro-ai": "2026-12-31",
+ "com.agent402index.preq/record-book": "2026-12-31"
 }

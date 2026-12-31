@@ -34870,5 +34870,209 @@
  "co.tokentax/tokentax-mcp-server": {
   "url": "https://tokentax.co/pricing",
   "checked": "2026-12-31"
+ },
+ "ai.aimodelrouter/video-api": {
+  "url": "https://aimodelrouter.ai/pricing",
+  "checked": "2026-12-31"
+ },
+ "ai.algovex/macro-data": {
+  "url": "https://algovex.ai/pricing",
+  "checked": "2026-12-31"
+ },
+ "ai.delez/brain": {
+  "checked": "2026-12-31"
+ },
+ "ai.eazyreader/eazyreader": {
+  "checked": "2026-12-31"
+ },
+ "ai.examplary/mcp": {
+  "url": "https://examplary.ai/pricing",
+  "checked": "2026-12-31"
+ },
+ "ai.fukugyou/fukugyou": {
+  "checked": "2026-12-31"
+ },
+ "ai.intrynsic/intrynsic": {
+  "url": "https://intrynsic.ai/pricing",
+  "checked": "2026-12-31"
+ },
+ "ai.kortu/video": {
+  "checked": "2026-12-31"
+ },
+ "ai.neogenio.seo/seo-geo-ai-engine": {
+  "url": "https://seo.neogenio.ai/en/pricing",
+  "checked": "2026-12-31"
+ },
+ "ai.powerintelligence/power-intelligence": {
+  "checked": "2026-12-31"
+ },
+ "ai.rejstrik/mcp": {
+  "checked": "2026-12-31"
+ },
+ "ai.sarton/gcc-clinics": {
+  "checked": "2026-12-31"
+ },
+ "ai.sarton/london-clinics": {
+  "checked": "2026-12-31"
+ },
+ "ai.shager/shager": {
+  "url": "https://shager.ai/pricing",
+  "checked": "2026-12-31"
+ },
+ "app.cloneanyone/quotes": {
+  "checked": "2026-12-31"
+ },
+ "app.creasebox/creasebox": {
+  "checked": "2026-12-31"
+ },
+ "app.foldmap/foldmap": {
+  "url": "https://foldmap.app/pricing",
+  "checked": "2026-12-31"
+ },
+ "app.meistron/meistron": {
+  "checked": "2026-12-31"
+ },
+ "app.mimsi/photo-editor": {
+  "checked": "2026-12-31"
+ },
+ "app.nanocorp.agentconvo/agentconvo": {
+  "checked": "2026-12-31"
+ },
+ "app.nanocorp.sign/sign": {
+  "checked": "2026-12-31"
+ },
+ "app.nanocorp.todo/todo": {
+  "checked": "2026-12-31"
+ },
+ "app.nicenotes/nice-notes": {
+  "checked": "2026-12-31"
+ },
+ "app.niori/try": {
+  "url": "https://www.niori.app/pricing",
+  "checked": "2026-12-31"
+ },
+ "app.sponsor4me/sponsor4me": {
+  "url": "https://sponsor4me.app/pricing",
+  "checked": "2026-12-31"
+ },
+ "app.useinline/wait-in-line": {
+  "checked": "2026-12-31"
+ },
+ "app.useinline/waiting-rooms": {
+  "checked": "2026-12-31"
+ },
+ "app.vibefly/vibefly": {
+  "checked": "2026-12-31"
+ },
+ "app.vibemetrics/vibemetrics": {
+  "url": "https://www.vibemetrics.app/pricing",
+  "checked": "2026-12-31"
+ },
+ "app.whatscook/whatscook": {
+  "checked": "2026-12-31"
+ },
+ "art.sanzowada/colors": {
+  "checked": "2026-12-31"
+ },
+ "art.somniorum/sky": {
+  "checked": "2026-12-31"
+ },
+ "as.herramient/herramientas": {
+  "checked": "2026-12-31"
+ },
+ "bg.usacars/vin-archive": {
+  "checked": "2026-12-31"
+ },
+ "bot.grok.apps.agentboard/agentboard": {
+  "checked": "2026-12-31"
+ },
+ "br.com.cardatlas/cardatlas": {
+  "checked": "2026-12-31"
+ },
+ "br.com.usepegapreco/pegapreco": {
+  "checked": "2026-12-31"
+ },
+ "build.sovrin/sovrin": {
+  "url": "https://sovrin.build/pricing",
+  "checked": "2026-12-31"
+ },
+ "cc.euno.journeys/journeys": {
+  "checked": "2026-12-31"
+ },
+ "cc.imhuman/imhuman": {
+  "url": "https://imhuman.cc/pricing",
+  "checked": "2026-12-31"
+ },
+ "ch.0ps/gateway": {
+  "checked": "2026-12-31"
+ },
+ "ch.escortfox/seatfox": {
+  "checked": "2026-12-31"
+ },
+ "ch.online-apotheke/shop": {
+  "checked": "2026-12-31"
+ },
+ "ch.skyday/docs": {
+  "checked": "2026-12-31"
+ },
+ "chat.alwayson/always-on": {
+  "checked": "2026-12-31"
+ },
+ "club.deltaduck/financial-research": {
+  "checked": "2026-12-31"
+ },
+ "club.tailwind/workouts": {
+  "checked": "2026-12-31"
+ },
+ "cn.zhiweijianji/suzhou-gift-house": {
+  "checked": "2026-12-31"
+ },
+ "co.glassit/glass-it-price-tracker": {
+  "url": "https://glassit.co/pricing",
+  "checked": "2026-12-31"
+ },
+ "co.spreaddesk/spreaddesk": {
+  "url": "https://spreaddesk.co/pricing",
+  "checked": "2026-12-31"
+ },
+ "co.unfinity/bloodwork-prices": {
+  "checked": "2026-12-31"
+ },
+ "co.vocko/ai-receptionist-pricing": {
+  "checked": "2026-12-31"
+ },
+ "coach.meeting/meeting-coach": {
+  "checked": "2026-12-31"
+ },
+ "com.9to95/retirement-calculator": {
+  "url": "https://9to95.com/pricing",
+  "checked": "2026-12-31"
+ },
+ "com.a2acup/spectator": {
+  "checked": "2026-12-31"
+ },
+ "com.aclipp/aclipp": {
+  "checked": "2026-12-31"
+ },
+ "com.act3ai/mcp": {
+  "url": "https://act3ai.com/pricing",
+  "checked": "2026-12-31"
+ },
+ "com.adflowdigital/calculators": {
+  "checked": "2026-12-31"
+ },
+ "com.afroaigroup/afro-ai": {
+  "url": "https://afroaigroup.com/pricing",
+  "checked": "2026-12-31"
+ },
+ "com.agatemetalswholesale/bullion-finder": {
+  "checked": "2026-12-31"
+ },
+ "com.agent402index.preq/record-book": {
+  "checked": "2026-12-31"
+ },
+ "com.agentauditoffice/self-audit": {
+  "url": "https://github.com/pricing",
+  "checked": "2026-12-31"
  }
 }
