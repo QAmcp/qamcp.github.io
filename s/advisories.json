@@ -11585,5 +11585,70 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.counterparts/memory": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories",
+   "OSV.dev"
+  ],
+  "items": [
+   {
+    "id": "GHSA-7r8m-p5j4-rhfm",
+    "summary": "Claude Code plugin hooks may run chat text as shell commands when another app imports them",
+    "severity": "high",
+    "published": "2026-12-22",
+    "url": "https://github.com/mlapeter/counterparts/security/advisories/GHSA-7r8m-p5j4-rhfm"
+   }
+  ]
+ },
+ "ai.finestructure/fine-structure": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.paidsync/google-ads": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.paidsync/google-analytics-ga4": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.paidsync/google-merchant-center": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.paidsync/google-tag-manager-gtm": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.paidsync/linkedin-ads": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.paidsync/meta-ads-facebook-ads": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }

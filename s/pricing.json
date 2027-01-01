@@ -35405,5 +35405,235 @@
  "com.balladlabs/ballad": {
   "url": "https://www.balladlabs.com/pricing",
   "checked": "2027-01-01"
+ },
+ "ae.logico/website": {
+  "checked": "2027-01-01"
+ },
+ "agency.jadehouse/jade-house": {
+  "checked": "2027-01-01"
+ },
+ "ai.apicalculator/prices": {
+  "checked": "2027-01-01"
+ },
+ "ai.callerup/callerup": {
+  "checked": "2027-01-01"
+ },
+ "ai.counterparts/memory": {
+  "checked": "2027-01-01"
+ },
+ "ai.escadre/handover": {
+  "checked": "2027-01-01"
+ },
+ "ai.finestructure/fine-structure": {
+  "url": "https://finestructure.ai/pricing",
+  "checked": "2027-01-01"
+ },
+ "ai.goosybear/goosy": {
+  "url": "https://goosybear.ai/pricing",
+  "checked": "2027-01-01"
+ },
+ "ai.jevlin/search": {
+  "checked": "2027-01-01"
+ },
+ "ai.lapkeu/laporan-keuangan": {
+  "checked": "2027-01-01"
+ },
+ "ai.mutalaa/mutalaa": {
+  "checked": "2027-01-01"
+ },
+ "ai.paidsync/google-ads": {
+  "url": "https://paidsync.ai/pricing",
+  "checked": "2027-01-01"
+ },
+ "ai.paidsync/google-analytics-ga4": {
+  "url": "https://paidsync.ai/pricing",
+  "checked": "2027-01-01"
+ },
+ "ai.paidsync/google-merchant-center": {
+  "url": "https://paidsync.ai/pricing",
+  "checked": "2027-01-01"
+ },
+ "ai.paidsync/google-tag-manager-gtm": {
+  "url": "https://paidsync.ai/pricing",
+  "checked": "2027-01-01"
+ },
+ "ai.paidsync/linkedin-ads": {
+  "url": "https://paidsync.ai/pricing",
+  "checked": "2027-01-01"
+ },
+ "ai.paidsync/meta-ads-facebook-ads": {
+  "url": "https://paidsync.ai/pricing",
+  "checked": "2027-01-01"
+ },
+ "ai.polyseek/executive-search": {
+  "checked": "2027-01-01"
+ },
+ "ai.portalo/agents": {
+  "checked": "2027-01-01"
+ },
+ "ai.privatecloud/mcp": {
+  "checked": "2027-01-01"
+ },
+ "ai.productbay/productbay": {
+  "checked": "2027-01-01"
+ },
+ "ai.sarton/dubai-hotels": {
+  "checked": "2027-01-01"
+ },
+ "ai.securemyagent/skill-safety-check": {
+  "url": "https://securemyagent.ai/pricing",
+  "checked": "2027-01-01"
+ },
+ "app.ainightmarket/market": {
+  "checked": "2027-01-01"
+ },
+ "app.editkaro/editkaro": {
+  "checked": "2027-01-01"
+ },
+ "app.konkurs/konkurs": {
+  "checked": "2027-01-01"
+ },
+ "app.nordiclab/nordiclab": {
+  "checked": "2027-01-01"
+ },
+ "app.plantpassportops/plant-passport-ops": {
+  "checked": "2027-01-01"
+ },
+ "app.pokam/mail": {
+  "url": "https://pokam.app/pricing",
+  "checked": "2027-01-01"
+ },
+ "app.promobite/site": {
+  "checked": "2027-01-01"
+ },
+ "app.vendorwatch/vendor-watch": {
+  "checked": "2027-01-01"
+ },
+ "app.vercel.ardelis/ardelis": {
+  "checked": "2027-01-01"
+ },
+ "be.enfy/energievergelijker": {
+  "checked": "2027-01-01"
+ },
+ "bot.grok.apps.pre-action-checks/pre-action-checks": {
+  "checked": "2027-01-01"
+ },
+ "bot.grok.apps.saudi-deals/saudi-deals": {
+  "checked": "2027-01-01"
+ },
+ "bot.grok.apps.solintel/solintel": {
+  "url": "https://solintel.apps.grok.bot/pricing",
+  "checked": "2027-01-01"
+ },
+ "bot.grok.apps.webintel/webintel": {
+  "url": "https://webintel.apps.grok.bot/pricing",
+  "checked": "2027-01-01"
+ },
+ "br.com.lcfconsulting/paid-tools": {
+  "checked": "2027-01-01"
+ },
+ "br.com.lexradar/lexradar": {
+  "checked": "2027-01-01"
+ },
+ "br.com.poupagaio/poupagaio": {
+  "checked": "2027-01-01"
+ },
+ "care.neel/health-insurance": {
+  "checked": "2027-01-01"
+ },
+ "cc.postmagic/postmagic": {
+  "url": "https://postmagic.cc/pricing",
+  "checked": "2027-01-01"
+ },
+ "ch.davosdesk/davos-desk": {
+  "checked": "2027-01-01"
+ },
+ "ch.lenaconcierge/concierge": {
+  "checked": "2027-01-01"
+ },
+ "ch.myswisschapter/salary-calculator": {
+  "url": "https://www.myswisschapter.ch/plans",
+  "checked": "2027-01-01"
+ },
+ "ch.pkvergleich/pensionskassen": {
+  "checked": "2027-01-01"
+ },
+ "cloud.embra/embra": {
+  "checked": "2027-01-01"
+ },
+ "co.aictionary/agent": {
+  "checked": "2027-01-01"
+ },
+ "co.cambin/cambin": {
+  "url": "https://cambin.co/pricing",
+  "checked": "2027-01-01"
+ },
+ "co.dealermagic/automotive-listing-tools": {
+  "url": "https://dealermagic.co/pricing",
+  "checked": "2027-01-01"
+ },
+ "co.dealithic/capital-passport": {
+  "checked": "2027-01-01"
+ },
+ "co.electricbill/tariffs": {
+  "checked": "2027-01-01"
+ },
+ "co.givemedata/givemedata": {
+  "url": "https://www.givemedata.co/pricing",
+  "checked": "2027-01-01"
+ },
+ "co.gridloop/us-grid": {
+  "checked": "2027-01-01"
+ },
+ "com.2lnr/mcp": {
+  "url": "https://2lnr.com/pricing",
+  "checked": "2027-01-01"
+ },
+ "com.2stallions/marketing-planner-malaysia": {
+  "url": "https://2stallions.com/pricing/",
+  "checked": "2027-01-01"
+ },
+ "com.2stallions/marketing-planner-singapore": {
+  "url": "https://2stallions.com/pricing/",
+  "checked": "2027-01-01"
+ },
+ "com.9to95/health-credit-2027": {
+  "url": "https://9to95.com/pricing",
+  "checked": "2027-01-01"
+ },
+ "com.a2zcrafter/shop": {
+  "checked": "2027-01-01"
+ },
+ "com.adopsmind/adtech-tools": {
+  "checked": "2027-01-01"
+ },
+ "com.aianimefightgenerator/animefightgen": {
+  "url": "https://aianimefightgenerator.com/pricing",
+  "checked": "2027-01-01"
+ },
+ "com.aigregate/ai-news": {
+  "checked": "2027-01-01"
+ },
+ "com.airporttocitycenter/transfer-answer": {
+  "checked": "2027-01-01"
+ },
+ "com.akixtek/prop-firm-rules": {
+  "url": "https://akixtek.com/pricing/",
+  "checked": "2027-01-01"
+ },
+ "com.api2ls/mcp": {
+  "checked": "2027-01-01"
+ },
+ "com.apichangelogs/ledger": {
+  "url": "https://apichangelogs.com/pricing",
+  "checked": "2027-01-01"
+ },
+ "com.arbling/beacon": {
+  "url": "https://arbling.com/pricing",
+  "checked": "2027-01-01"
+ },
+ "com.arbling/guides": {
+  "url": "https://arbling.com/pricing",
+  "checked": "2027-01-01"
  }
 }
