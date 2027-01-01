@@ -11564,5 +11564,26 @@
    "OSV.dev"
   ],
   "items": []
+ },
+ "ai.analyst/analyst-ai": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.classactionhero/unclaimed-money": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "app.hikamers.musetube/musetube": {
+  "checked": "2027-01-01",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
