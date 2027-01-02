@@ -11650,5 +11650,19 @@
    "GitHub Security Advisories"
   ],
   "items": []
+ },
+ "ai.paperedit/paperedit": {
+  "checked": "2027-01-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
+ },
+ "ai.utopaia/utopaia": {
+  "checked": "2027-01-02",
+  "sources": [
+   "GitHub Security Advisories"
+  ],
+  "items": []
  }
 }
